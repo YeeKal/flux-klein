@@ -6,7 +6,7 @@ export const SUPPORT_EMAIL = "yee@fluxklein.org"
 export const GPU_API_URL = process.env.GPU_API_BASE_URL || 'https://cdn.fluxklein.org/visual-logo/ogimage.webp';
 export const BAIDU_AI_STUDIO_API_URL = `https://85q8t7p8g4t3r5r2.aistudio-app.com/layout-parsing`
 //  twcr onup vszt skue
-export const DEMO_URL = "https://fluxklein.org/create?modelId=flux-2-klein-4b"
+export const DEMO_URL = "https://z-image.app/create?modelId=flux-2-klein-4b"
 
 export const DEFAULT_OG= "https://cdn.fluxklein.org/visual-logo/ogimage.webp"
 export const DEFAULT_CREDITS = 10
