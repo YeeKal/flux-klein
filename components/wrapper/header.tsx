@@ -191,7 +191,7 @@ export function Header({ toolMetaConfigs }: HeaderProps) {
             )}
           </Button>
         </div>
-        <AccountWrapper />
+        {/* <AccountWrapper /> */}
       </div>
 
       {/* Mobile Menu */}
