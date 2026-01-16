@@ -1,0 +1,49 @@
+{
+    "navigation": {
+        "home": "Início",
+        "tools": "Ferramentas",
+        "about": "Sobre",
+        "contact": "Contato",
+        "login": "Entrar",
+        "getStarted": "Começar"
+    },
+    "seo": {
+        "title": "FLUX.2 Klein Online - Gerador de Imagens IA Sub-segundo | fluxklein.org",
+        "description": "Experimente o FLUX.2 Klein, o modelo mais rápido da Black Forest Labs. Gere imagens de alta fidelidade em <0.5s. Licença Apache 2.0 (4B), capacidades de edição unificadas e otimizado para GPUs de consumo. Experimente grátis online.",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Gerador de Imagens IA Rápido, Modelo IA Apache 2.0, Geração de Imagens Interativa, Inferência Sub-segundo, Difusão de Baixa Latência",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "Melhorar",
+        "account": "Conta"
+    },
+    "header": {
+        "createLabel": "Criar",
+        "galleryLabel": "Galeria",
+        "FeaturesLabel": "Recursos",
+        "switch-language": "Idioma"
+    },
+    "footer": {
+        "tagline": "Instantâneo. Realista. Ilimitado.",
+        "copyright": " Todos os direitos reservados.",
+        "sections": [
+            {
+                "title": "PROJETO",
+                "links": []
+            },
+            {
+                "title": "LEGAL",
+                "links": []
+            }
+        ],
+        "friendslinklabel": "AMIGOS",
+        "disclaimer": "Isenção de responsabilidade: Este aplicativo é uma ferramenta independente de terceiros. Não somos afiliados, endossados ou conectados à Black Forest Labs. Nosso serviço usa os modelos Flux Klein por meio de APIs públicas autorizadas."
+    },
+    "notFound": {
+        "title": "Prompt Falhou",
+        "subTitle": "404: Alucinação",
+        "description": "Nossa IA fez o possível, mas esta página não existe no espaço latente. Pode ter sido excluída ou nunca existiu.",
+        "button": "Gerar Algo Legal"
+    }
+}

@@ -1,0 +1,501 @@
+{
+    "seo": {
+        "title": "FLUX.2 Klein Online - Sub-Sekunden KI Bildgenerator | fluxklein.org",
+        "description": "Erleben Sie FLUX.2 Klein, das schnellste Modell von Black Forest Labs. Generieren Sie High-Fidelity Bilder in <0,5s. Apache 2.0 (4B), unified editing, optimiert für Consumer GPUs. Jetzt kostenlos online testen.",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Schneller KI Bildgenerator, Apache 2.0 KI Modell, Interaktive Bildgenerierung, Sub-Sekunden Inferenz, Low Latency Diffusion",
+        "ogImage": "https://fluxklein.org/og-flux-klein.webp",
+        "creator": "@blackforestlabs_fan",
+        "structuredData": [
+            {
+                "@context": "https://schema.org",
+                "@type": "SoftwareApplication",
+                "name": "FLUX.2 Klein Online Generator",
+                "applicationCategory": "DesignApplication",
+                "operatingSystem": "Any (Web-based)",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "0",
+                    "priceCurrency": "USD"
+                },
+                "aggregateRating": {
+                    "@type": "AggregateRating",
+                    "ratingValue": "4.9",
+                    "reviewCount": "1840"
+                },
+                "featureList": [
+                    "Sub-Sekunden KI Bildgenerierung",
+                    "Text-to-Image und Image-to-Image Support",
+                    "Multi-Reference Generierung",
+                    "Läuft auf Consumer GPUs",
+                    "Offene Gewichte und entwicklerfreundlich"
+                ]
+            }
+        ]
+    },
+    "hero": {
+        "eyebrow": "🚀 Neue Veröffentlichung: FLUX.2 Klein Serie",
+        "titlePrefix": "Echtzeit-Bilderstellung mit",
+        "tagline": "Generieren und bearbeiten Sie hochwertige KI-Visuals sofort mit FLUX.2-klein – entwickelt für interaktive Workflows und Entwicklerintegration.",
+        "ctaButton": {
+            "text": "FLUX.2 Klein testen",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        },
+        "proButtonLable": "Mit mehr Modellen generieren",
+        "features": [
+            {
+                "icon": "Zap",
+                "text": "Sub-Sekunden Latenz"
+            },
+            {
+                "icon": "ImageIcon",
+                "text": "Fotorealistische Qualität"
+            },
+            {
+                "icon": "Layers",
+                "text": "Unified Editing"
+            }
+        ],
+        "backgroundImage": "https://fluxklein.org/hero-klein-abstract.webp"
+    },
+    "playground": {
+        "imageGenerator": {
+            "quotaLabel": "⚡ Klein Credits: {quota} übrig",
+            "turnstileError": "Verifizierung fehlgeschlagen. Bitte aktualisieren."
+        },
+        "actionButtons": {
+            "wantUnlimited": "Benötigen Sie mehr Durchsatz?",
+            "noCaptcha": "Warteschlange überspringen?",
+            "reset": "Zurücksetzen",
+            "random": "Überrasch mich",
+            "generating": "Destilliere...",
+            "run": "Schnell generieren",
+            "free": "(Kostenlose Demo)",
+            "noLoginRequired": "Sofortiger Zugriff • Keine Einrichtung"
+        },
+        "promptInput": {
+            "placeholder": "Ein Cyberpunk Streetfood-Verkäufer, Neonlichter, kinematisch 8k...",
+            "imageCount": {
+                "one": "1 Bild",
+                "two": "2 Bilder",
+                "four": "4 Bilder"
+            },
+            "captcha": {
+                "on": "AN",
+                "off": "AUS"
+            }
+        },
+        "imageCard": {
+            "generating": "Rendere...",
+            "waiting": "Warte auf Eingabe...",
+            "downloadImage": "JPG speichern",
+            "downloadHighRes": "PNG speichern",
+            "downloadFailed": "Fehler beim Speichern"
+        },
+        "resultsGrid": {
+            "prompt": "Eingabe Prompt:",
+            "generatedImages": "Klein Ausgabe"
+        },
+        "verification": {
+            "title": "Menschliche Verifizierung",
+            "description": "Um den kostenlosen Sub-Sekunden-Zugang aufrechtzuerhalten, bestätigen Sie bitte, dass Sie ein Mensch sind.",
+            "initializing": "Lade Sicherheitsabfrage...",
+            "upgradeToSkip": "API-Zugang erhalten (Überspringen)",
+            "signInToSkip": "Anmelden (Überspringen)",
+            "cancel": "Abbrechen"
+        },
+        "pricingModal": {
+            "title": {
+                "loggedIn": "Skalieren Sie Ihre Produktion",
+                "loggedOut": "Holen Sie sich mehr Flux Power"
+            },
+            "description": {
+                "loggedIn": "Greifen Sie auf die FLUX.2 Klein API für kommerzielle Integration zu.",
+                "loggedOut": "Registrieren Sie sich, um Ihren Verlauf zu speichern und Stapelverarbeitung freizuschalten."
+            },
+            "plans": {
+                "free": {
+                    "title": "Gast",
+                    "features": [
+                        {
+                            "icon": "Check",
+                            "text": "Zugang zu [klein] 4B",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "Check",
+                            "text": "Standard Geschwindigkeit",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "X",
+                            "text": "Mit Wasserzeichen",
+                            "highlight": false
+                        }
+                    ]
+                },
+                "pro": {
+                    "badge": "POWER USER",
+                    "title": "Creator",
+                    "features": [
+                        {
+                            "icon": "Zap",
+                            "text": "Prioritätszugang [klein] 9B"
+                        },
+                        {
+                            "icon": "Layers",
+                            "text": "Erweiterte In-painting Tools"
+                        },
+                        {
+                            "icon": "Download",
+                            "text": "Kommerzielle Lizenzrechte"
+                        }
+                    ],
+                    "cta": "Jetzt upgraden"
+                }
+            },
+            "footer": {
+                "promo": "🔥 Startangebot: API Credits inklusive",
+                "viewPlans": "Preise ansehen",
+                "guarantee": "Sichere Stripe Zahlung"
+            }
+        }
+    },
+    "imageGallery": {
+        "title": "Beispiele für Echtzeit-Bildgenerierung",
+        "description": "Eine kuratierte Galerie echter Bilder, die von FLUX.2-klein generiert wurden und Prompt-Genauigkeit, visuelle Wiedergabetreue und Echtzeit-Leistung in verschiedenen Stilen zeigen.",
+        "images": [
+            {
+                "src": "https://cdn.fluxklein.org/gallery/stylized-portrait-fox.webp",
+                "alt": "Ein stilisiertes Porträt eines Fuchses in einer kleinen Entdeckerjacke, ausdrucksstarke Augen, malerischer Illustrationsstil, warme Orange- und Petrol-Farbpalette, weiche Pinselstriche, detaillierte Felltextur"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/anime-girl-1.webp",
+                "alt": "Eine Illustration im Anime-Stil"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/klein-phrase.webp",
+                "alt": "Der helle, aufblasbare Schriftzug 'KLEIN' ist mit abwechselnden roten und weißen Streifen verziert, die einen fesselnden Wirbeleffekt erzeugen"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/fox-on-chair.webp",
+                "alt": "Ein Fuchs sitzt auf einem Holzstuhl in einem sonnendurchfluteten Raum"
+            }
+        ]
+    },
+    "features": {
+        "title": "Warum FLUX.2-klein heraussticht",
+        "description": "FLUX.2-klein definiert interaktive KI-Visuals neu, indem es rasante Inferenzgeschwindigkeit mit flexiblen Generierungs-Workflows kombiniert.",
+        "items": [
+            {
+                "icon": "Zap",
+                "title": "Sub-Sekunden Inferenz",
+                "description": "Angetrieben durch fortschrittliche adversarial distillation erreicht FLUX.2 Klein Inferenzzeiten von unter 0,5 Sekunden auf H100s. Dies ermöglicht ein wirklich 'interaktives' Erlebnis."
+            },
+            {
+                "icon": "Layers",
+                "title": "Einheitliche Text- und Bildeingabe",
+                "description": "Unterstützt klassisches Text-to-Image, Image-to-Image und Multi-Reference Generierung ohne Modellwechsel."
+            },
+            {
+                "icon": "Cpu",
+                "title": "Optimiert für Consumer GPUs",
+                "description": "Läuft effizient auf erschwinglichen Grafikkarten und ermöglicht breiteren Zugang ohne Enterprise-Hardware."
+            },
+            {
+                "icon": "Scale",
+                "title": "Multi-Reference Kontrolle",
+                "description": "Steuern Sie die Ausgabe mit mehreren Referenzbildern für höhere Stilgenauigkeit oder Konsistenz des Motivs."
+            },
+            {
+                "icon": "ShieldCheck",
+                "title": "Offene Modelle & Anpassung",
+                "description": "Offizielle Open-Weight Releases machen FLUX.2-klein ideal für Fine-Tuning, benutzerdefinierte Workflows und Forschung."
+            },
+            {
+                "icon": "Repeat",
+                "title": "Kohärente Multi-Shot Bearbeitung",
+                "description": "Klein zeichnet sich durch strukturelle Konsistenz aus. Sein einheitlicher Attention-Mechanismus ermöglicht präzise Beibehaltung des Motivs bei Bearbeitungsaufgaben."
+            }
+        ]
+    },
+    "useCases": {
+        "title": "Reale Anwendungen von FLUX.2-klein",
+        "description": "Ingenieure, Kreative und Designer nutzen FLUX.2-klein bereits in Workflows, die Geschwindigkeit, Flexibilität und multimodale visuelle Kontrolle erfordern.",
+        "scenarios": [
+            {
+                "key": "product-marketing",
+                "shortTitle": "E-Commerce Visuals",
+                "originalTitle": "Sofortige Produktvisuals & Kampagnen-Assets",
+                "tagline": "Generieren Sie polierte Produktrenderings und Kampagnenbilder ohne Fotoshooting.",
+                "description": "E-Commerce Teams können Produktbilder in verschiedenen Beleuchtungen und Hintergründen schnell prototypen – das spart Zeit und Kosten.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/product-marketing.webp",
+                        "alt": "case1-product-marketing"
+                    }
+                ]
+            },
+            {
+                "key": "mobile-app-design",
+                "shortTitle": "Mobile UI Mockups",
+                "originalTitle": "Realistische UI & Grafik Konzepte",
+                "tagline": "Generieren Sie Design-Mockups mit realen Texturen und Branding-Elementen.",
+                "description": "UI Designer können Interface-Screenshots, Icons und Concept Art direkt aus Prompts entwerfen, um Iterationszyklen zu beschleunigen.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/mobile-ui.webp",
+                        "alt": "Mobiles UI Design Mockup erstellt mit FLUX.2-klein"
+                    }
+                ]
+            },
+            {
+                "key": "game-art-prototyping",
+                "shortTitle": "Spiel Concept Art",
+                "originalTitle": "Schnelle Konzept-Iteration für Spielentwicklung",
+                "tagline": "Generieren Sie Spiel-Assets und Konzeptskizzen schnell während der Vorproduktion.",
+                "description": "Spielstudios können mehrere Variationen von Charakteren, Umgebungen oder Requisiten für die frühe Visionsfindung produzieren.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/game-concept.webp",
+                        "alt": "Spiel Concept Art mit FLUX.2-klein"
+                    }
+                ]
+            },
+            {
+                "key": "educational-content",
+                "shortTitle": "Visuelle Lernmaterialien",
+                "originalTitle": "KI-generierte Illustrationen für Bildung",
+                "tagline": "Erstellen Sie visuelle Erklärungen, um Lernmodule schneller zu unterstützen.",
+                "description": "Lehrer können Diagramme, illustrierte Beispiele und visuelle Storytelling-Elemente in Sekunden generieren.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/education.webp",
+                        "alt": "Bildungsvisuals erstellt mit FLUX.2-klein"
+                    }
+                ]
+            }
+        ]
+    },
+    "faq": {
+        "title": "Häufige Fragen zu FLUX.2 Klein",
+        "items": [
+            {
+                "question": "Was ist FLUX.2-klein?",
+                "answer": "FLUX.2-klein ist ein leichtgewichtiges, ultraschnelles KI-Bildgenerierungs- und Bearbeitungsmodell von Black Forest Labs."
+            },
+            {
+                "question": "Wie schnell kann FLUX.2-klein Bilder generieren?",
+                "answer": "Dank optimierter Architektur und Quantisierung kann FLUX.2-klein auf kompatiblen Consumer GPUs Bilder im Sub-Sekunden-Bereich produzieren."
+            },
+            {
+                "question": "Unterstützt FLUX.2-klein Bildbearbeitungs-Workflows?",
+                "answer": "Ja — das einheitliche Modell unterstützt Workflows wie Style Transfer, Bildvariation und referenzgeführte Generierung."
+            },
+            {
+                "question": "Kann ich FLUX.2-klein auf Consumer Hardware nutzen?",
+                "answer": "Ja. FLUX.2-klein ist darauf ausgelegt, effizient auf Mittelklasse-GPUs mit 12–16GB VRAM zu laufen."
+            },
+            {
+                "question": "Ist FLUX.2-klein Open Source?",
+                "answer": "Bestimmte Versionen von FLUX.2-klein werden unter offenen Lizenzen veröffentlicht, was Fine-Tuning und Forschung ermöglicht."
+            },
+            {
+                "question": "Wie schneidet es im Vergleich zu größeren Modellen ab?",
+                "answer": "Während größere Modelle marginale Qualitätsgewinne bieten können, priorisiert FLUX.2-klein Geschwindigkeit und Flexibilität, ideal für interaktive Nutzung."
+            },
+            {
+                "question": "Kann ich FLUX.2-klein in meine App integrieren?",
+                "answer": "Ja. Die offenen Gewichte und der Entwicklerfokus von FLUX.2-klein machen es gut geeignet für die Integration."
+            },
+            {
+                "question": "Welche Eingaben unterstützt FLUX.2-klein?",
+                "answer": "Das Modell unterstützt sowohl Text-Prompts als auch Bildreferenzen."
+            },
+            {
+                "question": "Was ist der Unterschied zwischen FLUX.2 Klein 4B und 9B?",
+                "answer": "Der Hauptunterschied ist die Balance zwischen Größe und Detail. Das 4B Modell ist das schnellste (Apache 2.0). Das 9B Modell bietet höhere Wiedergabetreue für Profis, benötigt aber etwas mehr VRAM (FLUX.1 [dev] Lizenz)."
+            },
+            {
+                "question": "Kann ich FLUX.2 Klein für kommerzielle Projekte nutzen?",
+                "answer": "Ja! Das FLUX.2 [klein] 4B Modell ist unter der Apache 2.0 Lizenz veröffentlicht, die kommerzielle Nutzung erlaubt."
+            },
+            {
+                "question": "Wie schnell ist 'Sub-Sekunde' wirklich?",
+                "answer": "Auf Enterprise-Hardware (wie H100s) weniger als 0,5 Sekunden. Auf High-End Consumer GPUs (wie RTX 4090) fast sofort."
+            },
+            {
+                "question": "Wo kann ich FLUX.2 Klein ohne Installation testen?",
+                "answer": "Genau hier! Wir haben das Modell über z-image.app integriert. Scrollen Sie einfach nach oben und legen Sie los."
+            },
+            {
+                "question": "Unterstützt es Image-to-Image oder Inpainting?",
+                "answer": "Ja. Klein handhabt Text-to-Image und Bildbearbeitung/Inpainting innerhalb derselben Modellgewichte."
+            },
+            {
+                "question": "Ist das Modell mit ComfyUI kompatibel?",
+                "answer": "Ja, die Community hat ComfyUI bereits aktualisiert, um FLUX.2 Architekturen zu unterstützen."
+            }
+        ]
+    },
+    "modelComparison": {
+        "title": "Die neue Geschwindigkeitsgrenze",
+        "badge": "Performance Benchmarks",
+        "description": "FLUX.2 Klein definiert den Kompromiss zwischen Latenz und Qualität neu. Vergleichen Sie es mit der vorherigen Generation.",
+        "items": [
+            {
+                "id": "latency",
+                "icon": "Timer",
+                "targetModel": "FLUX.1 Schnell",
+                "category": "Inferenzzeit",
+                "title": "2x Schnellere Inferenz",
+                "description": "Mit unter 0,5s übertrifft Klein den bisherigen Geschwindigkeitskönig Schnell deutlich und ermöglicht echte interaktive Frameraten.",
+                "metric": "< 0.5s",
+                "colors": {
+                    "text": "text-orange-600",
+                    "bg": "bg-orange-100",
+                    "fill": "fill-orange-600",
+                    "stroke": "stroke-orange-600",
+                    "border": "border-orange-200"
+                },
+                "svgType": "speed"
+            },
+            {
+                "id": "licensing",
+                "icon": "Scale",
+                "targetModel": "Midjourney / DALL-E 3",
+                "category": "Freiheit",
+                "title": "Offen Apache 2.0",
+                "description": "Im Gegensatz zu geschlossenen APIs gibt Ihnen Klein 4B volles Eigentum an den Gewichten.",
+                "metric": "Open Source",
+                "colors": {
+                    "text": "text-green-600",
+                    "bg": "bg-green-100",
+                    "fill": "fill-green-600",
+                    "stroke": "stroke-green-600",
+                    "border": "border-green-200"
+                },
+                "svgType": "cost"
+            },
+            {
+                "id": "vram",
+                "icon": "Microchip",
+                "targetModel": "SD3 Medium",
+                "category": "Effizienz",
+                "title": "Schlanke 4B Parameter",
+                "description": "Hochgradig destilliert, um auf Consumer-Hardware zu passen, ohne den 'Plastik'-Look kleinerer SD-Modelle.",
+                "metric": "12GB VRAM",
+                "colors": {
+                    "text": "text-blue-600",
+                    "bg": "bg-blue-100",
+                    "fill": "fill-blue-600",
+                    "stroke": "stroke-blue-600",
+                    "border": "border-blue-200"
+                },
+                "svgType": "vram"
+            },
+            {
+                "id": "versatility",
+                "icon": "Wand2",
+                "targetModel": "Traditionelle Modelle",
+                "category": "Workflow",
+                "title": "Unified Edit/Gen",
+                "description": "Kein Modellwechsel für Inpainting nötig. Klein versteht den Kontext nativ.",
+                "metric": "All-in-One",
+                "colors": {
+                    "text": "text-purple-600",
+                    "bg": "bg-purple-100",
+                    "fill": "fill-purple-600",
+                    "stroke": "stroke-purple-600",
+                    "border": "border-purple-200"
+                },
+                "svgType": "language"
+            }
+        ],
+        "footer": {
+            "text1": "Gemessen auf H100 PCIe",
+            "text2": "BFL Offizielle Benchmarks"
+        }
+    },
+    "imagePerformance": {
+        "title": "FLUX.2 Klein Spezifikationen",
+        "description": "Technische Daten für 4B und 9B Varianten",
+        "metrics": [
+            {
+                "icon": "Activity",
+                "label": "Benötigte Schritte",
+                "value": "4 Schritte",
+                "description": "Adversarial Distillation",
+                "highlight": true
+            },
+            {
+                "icon": "Box",
+                "label": "Parameter Anzahl",
+                "value": "4B / 9B",
+                "description": "Dense Transformer",
+                "highlight": false
+            },
+            {
+                "icon": "MonitorDown",
+                "label": "Min VRAM",
+                "value": "13 GB",
+                "description": "Consumer Ready",
+                "highlight": false
+            }
+        ],
+        "ctaText": "Performance testen"
+    },
+    "modelTiers": {
+        "title": "Die Klein Familie",
+        "description": "Wählen Sie die richtige Balance aus Geschwindigkeit und Wiedergabetreue.",
+        "label": {
+            "modelLabel": "VARIANTE",
+            "commingSoon": "Warteliste"
+        },
+        "items": [
+            {
+                "name": "FLUX.2 [klein] 4B",
+                "icon": "Zap",
+                "badge": "Blitzschnell",
+                "description": "Der ultimative Sprinter. 4B Parameter, Sub-Sekunden Inferenz. Perfekt für Edge-Geräte und Echtzeit-Apps.",
+                "ctaText": "4B Modell ausführen",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-4b",
+                "isPrimary": true,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] 9B",
+                "icon": "Image",
+                "badge": "High Fidelity",
+                "description": "Der Qualitäts-Champion. 9B Parameter bieten Details auf fast-Pro Niveau bei interaktiven Geschwindigkeiten.",
+                "ctaText": "9B Modell ausführen",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] Base",
+                "icon": "Database",
+                "badge": "Für Trainer",
+                "description": "Das Fundament. Nicht destillierte Gewichte mit voller latent-Fähigkeit. Ideal für LoRA-Training.",
+                "ctaText": "Base Modell ausführen",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            }
+        ],
+        "bottomCta": {
+            "title": "Suchen Sie mehr kreative KI?",
+            "description": "Greifen Sie auf die gesamte FLUX.2 Suite zu, einschließlich Pro-Versionen.",
+            "buttonText": "Zu Pro gehen",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    },
+    "cta": {
+        "title": "Null Einrichtung. Sofortige Kunst.",
+        "description": "Warum auf Downloads warten? Erleben Sie die Power von FLUX.2 Klein sofort in Ihrem Browser.",
+        "button": {
+            "text": "Starten (< 1s)",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    }
+}

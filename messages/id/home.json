@@ -1,0 +1,501 @@
+{
+    "seo": {
+        "title": "FLUX.2 Klein Online - Generator Gambar AI Sub-Detik | fluxklein.org",
+        "description": "Rasakan FLUX.2 Klein, model tercepat dari Black Forest Labs. Hasilkan gambar fidelitas tinggi dalam <0.5dtk. Lisensi Apache 2.0 (4B), kemampuan editing terpadu, dan dioptimalkan untuk GPU konsumen. Coba gratis online.",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Generator Gambar AI Cepat, Model AI Apache 2.0, Pembuatan Gambar Interaktif, Inferensi Sub-detik, Difusi Latensi Rendah",
+        "ogImage": "https://fluxklein.org/og-flux-klein.webp",
+        "creator": "@blackforestlabs_fan",
+        "structuredData": [
+            {
+                "@context": "https://schema.org",
+                "@type": "SoftwareApplication",
+                "name": "FLUX.2 Klein Online Generator",
+                "applicationCategory": "DesignApplication",
+                "operatingSystem": "Any (Web-based)",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "0",
+                    "priceCurrency": "USD"
+                },
+                "aggregateRating": {
+                    "@type": "AggregateRating",
+                    "ratingValue": "4.9",
+                    "reviewCount": "1840"
+                },
+                "featureList": [
+                    "Pembuatan gambar AI sub-detik",
+                    "Dukungan Text-to-Image dan Image-to-Image",
+                    "Pembuatan multi-referensi",
+                    "Berjalan di GPU konsumen",
+                    "Bobot terbuka dan ramah pengembang"
+                ]
+            }
+        ]
+    },
+    "hero": {
+        "eyebrow": "🚀 Rilis Baru: Seri FLUX.2 Klein",
+        "titlePrefix": "Pembuatan Gambar Real-Time dengan",
+        "tagline": "Hasilkan dan edit visual AI berkualitas tinggi secara instan dengan FLUX.2-klein – dirancang untuk alur kerja interaktif dan integrasi pengembang.",
+        "ctaButton": {
+            "text": "Coba FLUX.2 Klein",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        },
+        "proButtonLable": "Buat dengan Lebih Banyak Model",
+        "features": [
+            {
+                "icon": "Zap",
+                "text": "Latensi Sub-Detik"
+            },
+            {
+                "icon": "ImageIcon",
+                "text": "Kualitas Fotorealistik"
+            },
+            {
+                "icon": "Layers",
+                "text": "Editing Terpadu"
+            }
+        ],
+        "backgroundImage": "https://fluxklein.org/hero-klein-abstract.webp"
+    },
+    "playground": {
+        "imageGenerator": {
+            "quotaLabel": "⚡ Kredit Klein: {quota} Tersisa",
+            "turnstileError": "Verifikasi gagal. Silakan muat ulang."
+        },
+        "actionButtons": {
+            "wantUnlimited": "Butuh Throughput Lebih Tinggi?",
+            "noCaptcha": "Lompati Antrean?",
+            "reset": "Bersihkan",
+            "random": "Kejutkan Saya",
+            "generating": "Menyuling...",
+            "run": "Buat Cepat",
+            "free": "(Demo Gratis)",
+            "noLoginRequired": "Akses Instan • Tanpa Pengaturan"
+        },
+        "promptInput": {
+            "placeholder": "Pedagang kaki lima cyberpunk, lampu neon, sinematik 8k...",
+            "imageCount": {
+                "one": "1 Gambar",
+                "two": "2 Gambar",
+                "four": "4 Gambar"
+            },
+            "captcha": {
+                "on": "NYALA",
+                "off": "MATI"
+            }
+        },
+        "imageCard": {
+            "generating": "Merender...",
+            "waiting": "Menunggu input...",
+            "downloadImage": "Simpan JPG",
+            "downloadHighRes": "Simpan PNG",
+            "downloadFailed": "Gagal menyimpan"
+        },
+        "resultsGrid": {
+            "prompt": "Prompt Input:",
+            "generatedImages": "Output Klein"
+        },
+        "verification": {
+            "title": "Verifikasi Manusia",
+            "description": "Untuk mempertahankan akses sub-detik gratis, harap verifikasi bahwa Anda manusia.",
+            "initializing": "Memuat tantangan keamanan...",
+            "upgradeToSkip": "Dapatkan Akses API untuk Lewati",
+            "signInToSkip": "Masuk untuk Lewati",
+            "cancel": "Batal"
+        },
+        "pricingModal": {
+            "title": {
+                "loggedIn": "Skalakan Produksi Anda",
+                "loggedOut": "Dapatkan Lebih Banyak Kekuatan Flux"
+            },
+            "description": {
+                "loggedIn": "Akses API FLUX.2 Klein untuk integrasi komersial.",
+                "loggedOut": "Daftar untuk menyimpan riwayat Anda dan membuka pemrosesan batch."
+            },
+            "plans": {
+                "free": {
+                    "title": "Tamu",
+                    "features": [
+                        {
+                            "icon": "Check",
+                            "text": "Akses ke [klein] 4B",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "Check",
+                            "text": "Kecepatan Standar",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "X",
+                            "text": "Berayermark",
+                            "highlight": false
+                        }
+                    ]
+                },
+                "pro": {
+                    "badge": "POWER USER",
+                    "title": "Kreator",
+                    "features": [
+                        {
+                            "icon": "Zap",
+                            "text": "Prioritas Akses [klein] 9B"
+                        },
+                        {
+                            "icon": "Layers",
+                            "text": "Alat In-painting Canggih"
+                        },
+                        {
+                            "icon": "Download",
+                            "text": "Hak Lisensi Komersial"
+                        }
+                    ],
+                    "cta": "Tingkatkan Sekarang"
+                }
+            },
+            "footer": {
+                "promo": "🔥 Spesial Peluncuran: Termasuk Kredit API",
+                "viewPlans": "Lihat Harga",
+                "guarantee": "Pembayaran Aman Stripe"
+            }
+        }
+    },
+    "imageGallery": {
+        "title": "Contoh Pembuatan Gambar Real-Time",
+        "description": "Galeri gambar nyata yang dikurasi yang dihasilkan oleh FLUX.2-klein, menampilkan akurasi prompt, fidelitas visual, dan kinerja real-time di berbagai gaya.",
+        "images": [
+            {
+                "src": "https://cdn.fluxklein.org/gallery/stylized-portrait-fox.webp",
+                "alt": "Potret bergaya rubah mengenakan jaket penjelajah kecil, mata ekspresif, gaya ilustrasi lukisan, palet warna oranye dan teal hangat, sapuan kuas lembut, tekstur bulu rinci"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/anime-girl-1.webp",
+                "alt": "Ilustrasi gaya anime"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/klein-phrase.webp",
+                "alt": "Frasa tiup cerah 'KLEIN' dihiasi dengan garis merah dan putih bergantian yang menciptakan efek berputar yang menawan"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/fox-on-chair.webp",
+                "alt": "Rubah duduk di kursi kayu di ruangan yang diterangi matahari"
+            }
+        ]
+    },
+    "features": {
+        "title": "Mengapa FLUX.2-klein Menonjol",
+        "description": "FLUX.2-klein mendefinisikan ulang visual AI interaktif dengan menggabungkan kecepatan inferensi yang sangat cepat dengan alur kerja pembuatan yang fleksibel.",
+        "items": [
+            {
+                "icon": "Zap",
+                "title": "Inferensi Sub-Detik",
+                "description": "Didukung oleh distilasi adversarial canggih, FLUX.2 Klein mencapai waktu inferensi di bawah 0.5 detik pada H100s. Ini memungkinkan pengalaman yang benar-benar 'interaktif'."
+            },
+            {
+                "icon": "Layers",
+                "title": "Input Teks dan Gambar Terpadu",
+                "description": "Mendukung Text-to-Image klasik, Image-to-Image, dan pembuatan multi-referensi tanpa mengganti model."
+            },
+            {
+                "icon": "Cpu",
+                "title": "Dioptimalkan untuk GPU Konsumen",
+                "description": "Berjalan secara efisien pada kartu grafis yang terjangkau, memungkinkan akses yang lebih luas tanpa perangkat keras perusahaan."
+            },
+            {
+                "icon": "Scale",
+                "title": "Kontrol Multi-Referensi",
+                "description": "Pandu output menggunakan beberapa gambar referensi untuk presisi gaya atau konsistensi subjek yang lebih besar."
+            },
+            {
+                "icon": "ShieldCheck",
+                "title": "Model Terbuka & Kustomisasi",
+                "description": "Rilis bobot terbuka resmi menjadikan FLUX.2-klein ideal untuk fine-tuning, alur kerja kustom, dan pengembangan penelitian."
+            },
+            {
+                "icon": "Repeat",
+                "title": "Editing Multi-Shot Koheren",
+                "description": "Klein unggul dalam konsistensi struktural. Mekanisme perhatian terpadunya memungkinkan retensi subjek yang tepat selama tugas pengeditan."
+            }
+        ]
+    },
+    "useCases": {
+        "title": "Aplikasi Dunia Nyata FLUX.2-klein",
+        "description": "Insinyur, kreator, dan desainer sudah menggunakan FLUX.2-klein dalam alur kerja yang menuntut kecepatan, fleksibilitas, dan kontrol visual multi-modal.",
+        "scenarios": [
+            {
+                "key": "product-marketing",
+                "shortTitle": "Visual E-commerce",
+                "originalTitle": "Visual Produk Instan & Aset Kampanye",
+                "tagline": "Hasilkan render produk yang dipoles dan citra kampanye tanpa pemotretan.",
+                "description": "Tim e-commerce dapat dengan cepat membuat prototipe gambar produk dalam berbagai pencahayaan dan latar belakang.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/product-marketing.webp",
+                        "alt": "case1-product-marketing"
+                    }
+                ]
+            },
+            {
+                "key": "mobile-app-design",
+                "shortTitle": "Mockup UI Seluler",
+                "originalTitle": "Konsep UI & Grafis Realistis",
+                "tagline": "Hasilkan mockup desain dengan tekstur dunia nyata dan elemen branding.",
+                "description": "Desainer UI dapat menyusun tangkapan layar antarmuka, ikon, dan seni konsep langsung dari prompt.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/mobile-ui.webp",
+                        "alt": "Mockup desain UI seluler yang dibuat dengan FLUX.2-klein"
+                    }
+                ]
+            },
+            {
+                "key": "game-art-prototyping",
+                "shortTitle": "Seni Konsep Game",
+                "originalTitle": "Iterasi Konsep Cepat untuk Pengembangan Game",
+                "tagline": "Hasilkan aset game dan sketsa konsep dengan cepat selama pra-produksi.",
+                "description": "Studio game dapat memproduksi beberapa variasi karakter, lingkungan, atau properti untuk visi awal.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/game-concept.webp",
+                        "alt": "Seni konsep game dengan FLUX.2-klein"
+                    }
+                ]
+            },
+            {
+                "key": "educational-content",
+                "shortTitle": "Materi Pembelajaran Visual",
+                "originalTitle": "Ilustrasi Buatan AI untuk Pendidikan",
+                "tagline": "Buat penjelasan visual untuk mendukung modul pembelajaran lebih cepat.",
+                "description": "Guru dapat menghasilkan diagram, contoh bergambar, dan elemen visual storytelling dalam hitungan detik.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/education.webp",
+                        "alt": "Visual pendidikan yang dibuat dengan FLUX.2-klein"
+                    }
+                ]
+            }
+        ]
+    },
+    "faq": {
+        "title": "Pertanyaan Umum tentang FLUX.2 Klein",
+        "items": [
+            {
+                "question": "Apa itu FLUX.2-klein?",
+                "answer": "FLUX.2-klein adalah model pembuatan dan pengeditan gambar AI yang ringan dan sangat cepat yang dirilis oleh Black Forest Labs."
+            },
+            {
+                "question": "Seberapa cepat FLUX.2-klein dapat menghasilkan gambar?",
+                "answer": "Berkat arsitektur yang dioptimalkan dan kuantisasi, FLUX.2-klein dapat memproduksi gambar dalam waktu sub-detik pada GPU konsumen yang kompatibel."
+            },
+            {
+                "question": "Apakah FLUX.2-klein mendukung alur kerja pengeditan gambar?",
+                "answer": "Ya — model terpadu mendukung alur kerja pengeditan seperti transfer gaya, variasi gambar, dan pembuatan yang dipandu oleh visual referensi."
+            },
+            {
+                "question": "Bisakah saya menggunakan FLUX.2-klein pada perangkat keras konsumen?",
+                "answer": "Ya. FLUX.2-klein dirancang untuk berjalan secara efisien pada GPU kelas menengah dengan VRAM 12–16GB."
+            },
+            {
+                "question": "Apakah FLUX.2-klein open source?",
+                "answer": "Versi tertentu dari FLUX.2-klein dirilis di bawah lisensi terbuka, memungkinkan fine-tuning dan penelitian."
+            },
+            {
+                "question": "Bagaimana perbandingannya dengan model yang lebih besar?",
+                "answer": "Sementara model yang lebih besar mungkin menawarkan keunggulan kualitas marjinal, FLUX.2-klein memprioritaskan kecepatan dan fleksibilitas."
+            },
+            {
+                "question": "Bisakah saya mengintegrasikan FLUX.2-klein ke dalam aplikasi saya?",
+                "answer": "Ya. Bobot terbuka dan fokus pengembang FLUX.2-klein membuatnya cocok untuk integrasi."
+            },
+            {
+                "question": "Input apa yang didukung FLUX.2-klein?",
+                "answer": "Model ini mendukung prompt teks dan referensi gambar."
+            },
+            {
+                "question": "Apa perbedaan antara FLUX.2 Klein 4B dan 9B?",
+                "answer": "Perbedaan utama adalah keseimbangan antara ukuran dan detail. Model 4B adalah yang tercepat (Apache 2.0). Model 9B menawarkan fidelitas lebih tinggi untuk pro tetapi membutuhkan sedikit lebih banyak VRAM."
+            },
+            {
+                "question": "Bisakah saya menggunakan FLUX.2 Klein untuk proyek komersial?",
+                "answer": "Ya! Model FLUX.2 [klein] 4B dirilis di bawah lisensi Apache 2.0, yang secara eksplisit mengizinkan penggunaan komersial."
+            },
+            {
+                "question": "Seberapa cepat 'sub-detik' sebenarnya?",
+                "answer": "Pada perangkat keras perusahaan (seperti H100s), kurang dari 0.5 detik. Pada GPU konsumen kelas atas (seperti RTX 4090), hampir instan."
+            },
+            {
+                "question": "Di mana saya dapat mencoba FLUX.2 Klein tanpa menginstal apa pun?",
+                "answer": "Tepat di sini! Kami telah mengintegrasikan model melalui z-image.app. Cukup gulir ke atas dan coba."
+            },
+            {
+                "question": "Apakah itu mendukung image-to-image atau inpainting?",
+                "answer": "Ya. Klein menangani text-to-image dan pengeditan gambar/inpainting dalam bobot model yang sama."
+            },
+            {
+                "question": "Apakah model ini kompatibel dengan ComfyUI?",
+                "answer": "Ya, komunitas telah memperbarui ComfyUI untuk mendukung arsitektur FLUX.2."
+            }
+        ]
+    },
+    "modelComparison": {
+        "title": "Mendefinisikan Batas Kecepatan Baru",
+        "badge": "Benchmark Kinerja",
+        "description": "FLUX.2 Klein mendefinisikan ulang trade-off antara latensi dan kualitas. Bandingkan dengan generasi sebelumnya.",
+        "items": [
+            {
+                "id": "latency",
+                "icon": "Timer",
+                "targetModel": "FLUX.1 Schnell",
+                "category": "Waktu Inferensi",
+                "title": "Inferensi 2x Lebih Cepat",
+                "description": "Dengan kurang dari 0.5dtk, Klein melampaui Schnell, memungkinkan framerate interaktif yang sebenarnya.",
+                "metric": "< 0.5dtk",
+                "colors": {
+                    "text": "text-orange-600",
+                    "bg": "bg-orange-100",
+                    "fill": "fill-orange-600",
+                    "stroke": "stroke-orange-600",
+                    "border": "border-orange-200"
+                },
+                "svgType": "speed"
+            },
+            {
+                "id": "licensing",
+                "icon": "Scale",
+                "targetModel": "Midjourney / DALL-E 3",
+                "category": "Kebebasan",
+                "title": "Apache 2.0 Terbuka",
+                "description": "Tidak seperti API tertutup, Klein 4B memberi Anda kepemilikan penuh atas bobot.",
+                "metric": "Open Source",
+                "colors": {
+                    "text": "text-green-600",
+                    "bg": "bg-green-100",
+                    "fill": "fill-green-600",
+                    "stroke": "stroke-green-600",
+                    "border": "border-green-200"
+                },
+                "svgType": "cost"
+            },
+            {
+                "id": "vram",
+                "icon": "Microchip",
+                "targetModel": "SD3 Medium",
+                "category": "Efisiensi",
+                "title": "Parameter 4B Ramping",
+                "description": "Sangat didistilasi agar muat di perangkat keras konsumen tanpa tampilan 'plastik'.",
+                "metric": "12GB VRAM",
+                "colors": {
+                    "text": "text-blue-600",
+                    "bg": "bg-blue-100",
+                    "fill": "fill-blue-600",
+                    "stroke": "stroke-blue-600",
+                    "border": "border-blue-200"
+                },
+                "svgType": "vram"
+            },
+            {
+                "id": "versatility",
+                "icon": "Wand2",
+                "targetModel": "Model Tradisional",
+                "category": "Alur Kerja",
+                "title": "Edit/Gen Terpadu",
+                "description": "Tidak perlu mengganti model untuk inpainting. Klein memahami konteks secara alami.",
+                "metric": "All-in-One",
+                "colors": {
+                    "text": "text-purple-600",
+                    "bg": "bg-purple-100",
+                    "fill": "fill-purple-600",
+                    "stroke": "stroke-purple-600",
+                    "border": "border-purple-200"
+                },
+                "svgType": "language"
+            }
+        ],
+        "footer": {
+            "text1": "Diukur pada H100 PCIe",
+            "text2": "Benchmark Resmi BFL"
+        }
+    },
+    "imagePerformance": {
+        "title": "Spesifikasi FLUX.2 Klein",
+        "description": "Spesifikasi teknis untuk varian 4B dan 9B",
+        "metrics": [
+            {
+                "icon": "Activity",
+                "label": "Langkah Diperlukan",
+                "value": "4 Langkah",
+                "description": "Distilasi Adversarial",
+                "highlight": true
+            },
+            {
+                "icon": "Box",
+                "label": "Jumlah Parameter",
+                "value": "4B / 9B",
+                "description": "Dense Transformer",
+                "highlight": false
+            },
+            {
+                "icon": "MonitorDown",
+                "label": "Min VRAM",
+                "value": "13 GB",
+                "description": "Siap Konsumen",
+                "highlight": false
+            }
+        ],
+        "ctaText": "Uji Kinerja"
+    },
+    "modelTiers": {
+        "title": "Keluarga Klein",
+        "description": "Pilih keseimbangan kecepatan dan fidelitas yang tepat.",
+        "label": {
+            "modelLabel": "VARIAN",
+            "commingSoon": "Daftar Tunggu"
+        },
+        "items": [
+            {
+                "name": "FLUX.2 [klein] 4B",
+                "icon": "Zap",
+                "badge": "Secepat Kilat",
+                "description": "Speedster pamungkas. 4B parameter, inferensi sub-detik. Sempurna untuk aplikasi real-time.",
+                "ctaText": "Jalankan Model 4B",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-4b",
+                "isPrimary": true,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] 9B",
+                "icon": "Image",
+                "badge": "Fidelitas Tinggi",
+                "description": "Juara kualitas. 9B parameter menawarkan detail tingkat Pro dengan kecepatan interaktif.",
+                "ctaText": "Jalankan Model 9B",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] Base",
+                "icon": "Database",
+                "badge": "Untuk Pelatih",
+                "description": "Fondasi. Bobot tidak didistilasi. Ideal untuk pelatihan LoRA.",
+                "ctaText": "Jalankan Model Base",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            }
+        ],
+        "bottomCta": {
+            "title": "Mencari lebih banyak AI kreatif?",
+            "description": "Akses rangkaian lengkap model FLUX.2, termasuk versi Pro.",
+            "buttonText": "Buka Pro",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    },
+    "cta": {
+        "title": "Nol Pengaturan. Seni Instan.",
+        "description": "Mengapa menunggu unduhan? Rasakan kekuatan FLUX.2 Klein segera di browser Anda.",
+        "button": {
+            "text": "Mulai Membuat (< 1s)",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    }
+}

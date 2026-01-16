@@ -1,0 +1,49 @@
+{
+    "navigation": {
+        "home": "হোম",
+        "tools": "টুলস",
+        "about": "সম্পর্কে",
+        "contact": "যোগাযোগ",
+        "login": "লগইন",
+        "getStarted": "শুরু করুন"
+    },
+    "seo": {
+        "title": "FLUX.2 Klein অনলাইন - সাব-সেকেন্ড AI ইমেজ জেনারেটর | fluxklein.org",
+        "description": "FLUX.2 Klein-এর অভিজ্ঞতা নিন, Black Forest Labs-এর দ্রুততম মডেল। <0.5 সেকেন্ডে উচ্চ-মানের ছবি তৈরি করুন। Apache 2.0 লাইসেন্স (4B), ইউনিফাইড এডিটিং ক্ষমতা এবং কনজিউমার GPU-এর জন্য অপ্টিমাইজ করা। অনলাইনে বিনামূল্যে চেষ্টা করুন।",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Fast AI Image Generator, Apache 2.0 AI Model, Interactive Image Generation, Sub-second Inference, Low Latency Diffusion",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "আপগ্রেড",
+        "account": "অ্যাকাউন্ট"
+    },
+    "header": {
+        "createLabel": "তৈরি করুন",
+        "galleryLabel": "গ্যালারি",
+        "FeaturesLabel": "বৈশিষ্ট্য",
+        "switch-language": "ভাষা"
+    },
+    "footer": {
+        "tagline": "তাৎক্ষণিক। বাস্তবসম্মত। সীমাহীন।",
+        "copyright": " সর্বস্বত্ব সংরক্ষিত।",
+        "sections": [
+            {
+                "title": "প্রজেক্ট",
+                "links": []
+            },
+            {
+                "title": "আইনি",
+                "links": []
+            }
+        ],
+        "friendslinklabel": "বন্ধুরা",
+        "disclaimer": "দাবিত্যাগ: এই অ্যাপটি একটি স্বাধীন তৃতীয় পক্ষের টুল। আমরা Black Forest Labs-এর সাথে অনুমোদিত বা সংযুক্ত নই। আমাদের পরিষেবা অনুমোদিত পাবলিক API-এর মাধ্যমে Flux Klein মডেলগুলি ব্যবহার করে।"
+    },
+    "notFound": {
+        "title": "প্রম্পট ব্যর্থ হয়েছে",
+        "subTitle": "404: হ্যালুসিনেশন",
+        "description": "আমাদের AI যথাসাধ্য চেষ্টা করেছে, কিন্তু এই পৃষ্ঠাটি নির্দিষ্ট স্পেস-এ বিদ্যমান নেই। এটি মুছে ফেলা হতে পারে বা কখনও ছিল না।",
+        "button": "দারুণ কিছু তৈরি করুন"
+    }
+}

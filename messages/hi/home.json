@@ -1,0 +1,501 @@
+{
+    "seo": {
+        "title": "FLUX.2 Klein Online - Sub-Second AI Image Generator | fluxklein.org",
+        "description": "FLUX.2 Klein, Black Forest Labs का अब तक का सबसे तेज़ मॉडल, का अनुभव करें। <0.5s में high-fidelity images generate करें। Apache 2.0 licensed (4B), unified editing capabilities, और consumer GPUs के लिए optimized। इसे अभी मुफ़्त में ऑनलाइन आज़माएं।",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Fast AI Image Generator, Apache 2.0 AI Model, Interactive Image Generation, Sub-second Inference, Low Latency Diffusion",
+        "ogImage": "https://fluxklein.org/og-flux-klein.webp",
+        "creator": "@blackforestlabs_fan",
+        "structuredData": [
+            {
+                "@context": "https://schema.org",
+                "@type": "SoftwareApplication",
+                "name": "FLUX.2 Klein Online Generator",
+                "applicationCategory": "DesignApplication",
+                "operatingSystem": "Any (Web-based)",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "0",
+                    "priceCurrency": "USD"
+                },
+                "aggregateRating": {
+                    "@type": "AggregateRating",
+                    "ratingValue": "4.9",
+                    "reviewCount": "1840"
+                },
+                "featureList": [
+                    "Sub-second AI image generation",
+                    "Text-to-Image और Image-to-Image support",
+                    "Multi-reference image generation",
+                    "Consumer GPUs पर चलता है",
+                    "Open-weight और developer-friendly"
+                ]
+            }
+        ]
+    },
+    "hero": {
+        "eyebrow": "🚀 New Release: FLUX.2 Klein Series",
+        "titlePrefix": "Real-Time Image Creation with",
+        "tagline": "Real FLUX.2-klein के साथ high-quality AI visuals तुरंत generate और edit करें – interactive workflows और developer integration के लिए डिज़ाइन किया गया।",
+        "ctaButton": {
+            "text": "FLUX.2 Klein आज़माएं",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        },
+        "proButtonLable": "और Models के साथ Generate करें",
+        "features": [
+            {
+                "icon": "Zap",
+                "text": "Sub-Second Latency"
+            },
+            {
+                "icon": "ImageIcon",
+                "text": "Photorealistic Quality"
+            },
+            {
+                "icon": "Layers",
+                "text": "Unified Editing"
+            }
+        ],
+        "backgroundImage": "https://fluxklein.org/hero-klein-abstract.webp"
+    },
+    "playground": {
+        "imageGenerator": {
+            "quotaLabel": "⚡ Klein Credits: {quota} बचे हैं",
+            "turnstileError": "Verification failed. कृपया refresh करें।"
+        },
+        "actionButtons": {
+            "wantUnlimited": "Higher Throughput चाहिए?",
+            "noCaptcha": "Queue Skip करें?",
+            "reset": "Clear",
+            "random": "Surprise Me",
+            "generating": "Distilling...",
+            "run": "Generate Fast",
+            "free": "(Free Demo)",
+            "noLoginRequired": "Instant Access • कोई Setup Required नहीं"
+        },
+        "promptInput": {
+            "placeholder": "A cyberpunk street food vendor, neon lights, cinematic 8k...",
+            "imageCount": {
+                "one": "1 Image",
+                "two": "2 Images",
+                "four": "4 Images"
+            },
+            "captcha": {
+                "on": "ON",
+                "off": "OFF"
+            }
+        },
+        "imageCard": {
+            "generating": "Rendering...",
+            "waiting": "Input का इंतज़ार...",
+            "downloadImage": "Save JPG",
+            "downloadHighRes": "Save PNG",
+            "downloadFailed": "Error saving"
+        },
+        "resultsGrid": {
+            "prompt": "Input Prompt:",
+            "generatedImages": "Klein Output"
+        },
+        "verification": {
+            "title": "Human Verification",
+            "description": "Free sub-second access बनाए रखने के लिए, कृपया verify करें कि आप इंसान हैं।",
+            "initializing": "Loading security challenge...",
+            "upgradeToSkip": "Skip करने के लिए API Access प्राप्त करें",
+            "signInToSkip": "Skip करने के लिए Login करें",
+            "cancel": "Cancel"
+        },
+        "pricingModal": {
+            "title": {
+                "loggedIn": "Scale Your Production",
+                "loggedOut": "Get More Flux Power"
+            },
+            "description": {
+                "loggedIn": "Commercial integration के लिए FLUX.2 Klein API access करें।",
+                "loggedOut": "अपनी generation history save करने और batch processing unlock करने के लिए Sign up करें।"
+            },
+            "plans": {
+                "free": {
+                    "title": "Guest",
+                    "features": [
+                        {
+                            "icon": "Check",
+                            "text": "[klein] 4B का Access",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "Check",
+                            "text": "Standard Speed",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "X",
+                            "text": "Watermarked",
+                            "highlight": false
+                        }
+                    ]
+                },
+                "pro": {
+                    "badge": "POWER USER",
+                    "title": "Creator",
+                    "features": [
+                        {
+                            "icon": "Zap",
+                            "text": "Priority [klein] 9B Access"
+                        },
+                        {
+                            "icon": "Layers",
+                            "text": "Advanced In-painting Tools"
+                        },
+                        {
+                            "icon": "Download",
+                            "text": "Commercial License Rights"
+                        }
+                    ],
+                    "cta": "Upgrade Now"
+                }
+            },
+            "footer": {
+                "promo": "🔥 Launch Special: API Credits Included",
+                "viewPlans": "See Pricing",
+                "guarantee": "Secure Stripe Payment"
+            }
+        }
+    },
+    "imageGallery": {
+        "title": "Real-Time Image Generation Examples",
+        "description": "FLUX.2-klein द्वारा generate की गई real images की एक curated gallery, जो विभिन्न styles और subjects में prompt accuracy, visual fidelity और real-time performance को प्रदर्शित करती है।",
+        "images": [
+            {
+                "src": "https://cdn.fluxklein.org/gallery/stylized-portrait-fox.webp",
+                "alt": "एक छोटी explorer jacket पहने एक लोमड़ी का stylized portrait, expressive eyes, painterly illustration style, warm orange और teal color palette, soft brush strokes, detailed fur texture, whimsical लेकिन high quality"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/anime-girl-1.webp",
+                "alt": "एक anime style illustration"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/klein-phrase.webp",
+                "alt": "एक bright, inflatable phrase 'KLEIN' जो alternating red और white stripes से सजी है जो एक captivating swirling effect बनाती है"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/fox-on-chair.webp",
+                "alt": "एक लोमड़ी जो एक sunlit room में लकड़ी की कुर्सी पर बैठी है"
+            }
+        ]
+    },
+    "features": {
+        "title": "FLUX.2-klein क्यों सबसे अलग है",
+        "description": "FLUX.2-klein flexible generation workflows के साथ blazing inference speed को combine करके interactive AI visuals को फिर से define करता है।",
+        "items": [
+            {
+                "icon": "Zap",
+                "title": "Sub-Second Inference",
+                "description": "Advanced adversarial distillation द्वारा संचालित, FLUX.2 Klein H100s पर 0.5 seconds से कम inference times प्राप्त करता है। यह एक truly 'interactive' experience सक्षम करता है जहां आपके type करते ही images तुरंत evolve होती हैं।"
+            },
+            {
+                "icon": "Layers",
+                "title": "Unified Text और Image Input",
+                "description": "बिना model switch किए classic Text-to-Image, Image-to-Image, और multi-reference generation को support करता है।"
+            },
+            {
+                "icon": "Cpu",
+                "title": "Optimized for Consumer GPUs",
+                "description": "Affordable graphics cards पर कुशलतापूर्वक चलता है, जिससे enterprise hardware के बिना व्यापक access की अनुमति मिलती है।"
+            },
+            {
+                "icon": "Scale",
+                "title": "Multi-Reference Control",
+                "description": "अधिक सटीक style या subject consistency के लिए multiple reference images का उपयोग करके output को guide करें।"
+            },
+            {
+                "icon": "ShieldCheck",
+                "title": "Open Models & Customization",
+                "description": "Official open-weight releases FLUX.2-klein को fine-tuning, custom workflows, और research development के लिए ideal बनाते हैं।"
+            },
+            {
+                "icon": "Repeat",
+                "title": "Coherent Multi-Shot Editing",
+                "description": "Klein structural consistency में उत्कृष्ट है। इसका unified attention mechanism editing tasks के दौरान precise subject retention की अनुमति देता है, जो इसे consistent character creation और iterative design workflows के लिए ideal बनाता है।"
+            }
+        ]
+    },
+    "useCases": {
+        "title": "Real-World FLUX.2-klein Applications",
+        "description": "Engineers, creators, और designers पहले से ही FLUX.2-klein का उपयोग उन workflows में कर रहे हैं जो speed, flexibility, और multi-modal visual control की मांग करते हैं।",
+        "scenarios": [
+            {
+                "key": "product-marketing",
+                "shortTitle": "E-commerce Visuals",
+                "originalTitle": "Instant Product Visuals & Campaign Assets",
+                "tagline": "बिना photoshoot के polished product renders और campaign imagery generate करें।",
+                "description": "E-commerce teams अलग-अलग lighting, backgrounds, और contexts में product images को तेजी से prototype कर सकती हैं—online catalogs के लिए समय और लागत कम कर सकती हैं।",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/product-marketing.webp",
+                        "alt": "case1-product-marketing"
+                    }
+                ]
+            },
+            {
+                "key": "mobile-app-design",
+                "shortTitle": "Mobile App UI Mockups",
+                "originalTitle": "Realistic UI & Graphic Concepts",
+                "tagline": "Real-world textures और branding elements के साथ design mockups generate करें।",
+                "description": "UI designers interface screenshots, icons, और concept art सीधे prompts से draft कर सकते हैं ताकि iteration cycles को तेज़ किया जा सके।",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/mobile-ui.webp",
+                        "alt": "FLUX.2-klein के साथ generate किया गया Mobile UI design mockup"
+                    }
+                ]
+            },
+            {
+                "key": "game-art-prototyping",
+                "shortTitle": "Game Concept Art",
+                "originalTitle": "Fast Concept Iteration for Game Development",
+                "tagline": "Pre-production के दौरान game assets और concept sketches जल्दी generate करें।",
+                "description": "Game studios early vision casting और team alignment के लिए multiple character, environment, या prop variations produce कर सकते हैं।",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/game-concept.webp",
+                        "alt": "FLUX.2-klein के साथ Game concept art"
+                    }
+                ]
+            },
+            {
+                "key": "educational-content",
+                "shortTitle": "Visual Learning Materials",
+                "originalTitle": "AI-Generated Illustrations for Education",
+                "tagline": "Learning modules को support करने के लिए visual explanations तेजी से बनाएं।",
+                "description": "Teachers और instructional designers कुछ ही सेकंड में diagrams, illustrated examples, और visual storytelling elements generate कर सकते हैं।",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/education.webp",
+                        "alt": "FLUX.2-klein के साथ बनाए गए Educational visuals"
+                    }
+                ]
+            }
+        ]
+    },
+    "faq": {
+        "title": "FLUX.2 Klein के बारे में अक्सर पूछे जाने वाले सवाल",
+        "items": [
+            {
+                "question": "FLUX.2-klein क्या है?",
+                "answer": "FLUX.2-klein एक lightweight, ultra-fast AI image generation और editing model है जिसे Black Forest Labs द्वारा release किया गया है, जो text-to-image, image-to-image, और multi-reference generation को support करता है।"
+            },
+            {
+                "question": "FLUX.2-klein कितनी तेजी से images generate कर सकता है?",
+                "answer": "Optimized architecture और quantization की बदौलत, FLUX.2-klein compatible consumer GPUs पर sub-second time में images produce कर सकता है।"
+            },
+            {
+                "question": "क्या FLUX.2-klein image editing workflows को support करता है?",
+                "answer": "हां — unified model style transfer, image variation, और reference visuals द्वारा guided generation जैसे editing workflows को support करता है।"
+            },
+            {
+                "question": "क्या मैं consumer hardware पर FLUX.2-klein का उपयोग कर सकता हूं?",
+                "answer": "हां। FLUX.2-klein को enterprise hardware के बिना 12–16GB VRAM वाले mid-range GPUs पर कुशलतापूर्वक चलाने के लिए डिज़ाइन किया गया है।"
+            },
+            {
+                "question": "क्या FLUX.2-klein open source है?",
+                "answer": "FLUX.2-klein के कुछ versions open licenses के तहत release किए गए हैं, जो fine-tuning, research, और custom integration को सक्षम करते हैं।"
+            },
+            {
+                "question": "ये बड़े models की तुलना में कैसा है?",
+                "answer": "जबकि बड़े models marginal quality gains प्रदान कर सकते हैं, FLUX.2-klein speed और flexibility को प्राथमिकता देता है, जो इसे interactive और real-time use cases के लिए ideal बनाता है।"
+            },
+            {
+                "question": "क्या मैं FLUX.2-klein को अपनी app में integrate कर सकता हूं?",
+                "answer": "हां। FLUX.2-klein के open weights और developer focus इसे creative tools और platforms में integration के लिए उपयुक्त बनाते हैं।"
+            },
+            {
+                "question": "FLUX.2-klein किन inputs को support करता है?",
+                "answer": "यह model text prompts और image references दोनों को support करता है, जो controlled visual outputs के लिए hybrid workflows की अनुमति देता है।"
+            },
+            {
+                "question": "FLUX.2 Klein 4B और 9B में क्या अंतर है?",
+                "answer": "मुख्य अंतर size और detail के बीच संतुलन का है। 4B model सबसे तेज़ और सबसे lightweight है, consumer hardware के लिए optimized है और permissive Apache 2.0 license के तहत release किया गया है। 9B model professional use cases के लिए higher fidelity और prompt adherence प्रदान करता है लेकिन थोड़ी अधिक VRAM की आवश्यकता होती है।"
+            },
+            {
+                "question": "क्या मैं commercial projects के लिए FLUX.2 Klein का उपयोग कर सकता हूं?",
+                "answer": "हां! FLUX.2 [klein] 4B model Apache 2.0 license के तहत release किया गया है, जो स्पष्ट रूप से commercial use, modification, और distribution की अनुमति देता है। 9B model FLUX.1 [dev] non-commercial license के अंतर्गत आता है।"
+            },
+            {
+                "question": "'Sub-second' वास्तव में कितना तेज़ है?",
+                "answer": "Enterprise-grade hardware (जैसे H100s) पर, FLUX.2 Klein 0.5 seconds से कम समय में images generate कर सकता है। High-end consumer GPUs (जैसे RTX 4090) पर, आप near-instant results प्राप्त कर सकते हैं, जिससे यह एक real-time painting tool जैसा महसूस होता है।"
+            },
+            {
+                "question": "मैं बिना कुछ install किए FLUX.2 Klein को कहां आज़मा सकता हूं?",
+                "answer": "आप इसे यहीं आज़मा सकते हैं! हमने z-image.app के माध्यम से model को integrate किया है। बस hero section तक ऊपर scroll करें, एक prompt type करें, और speed का प्रत्यक्ष अनुभव करने के लिए generate दबाएं।"
+            },
+            {
+                "question": "क्या यह image-to-image या inpainting को support करता है?",
+                "answer": "हां। Klein के breakthrough features में से एक इसका unified architecture है। पिछले models के विपरीत जिन्हें inpainting के लिए अलग checkpoints की आवश्यकता होती थी, Klein text-to-image और image editing/inpainting को same model weights के भीतर handle करता है।"
+            },
+            {
+                "question": "क्या model ComfyUI के साथ compatible है?",
+                "answer": "हां, community ने FLUX.2 architectures को support करने के लिए ComfyUI को पहले ही update कर दिया है। आप GGUF या SafeTensors checkpoints को सीधे load कर सकते हैं और workflows build करना शुरू कर सकते हैं।"
+            }
+        ]
+    },
+    "modelComparison": {
+        "title": "Defining the New Speed Frontier",
+        "badge": "Performance Benchmarks",
+        "description": "FLUX.2 Klein latency और quality के बीच trade-off को redefine करता है। इसकी तुलना पिछली generation के fast models से करें।",
+        "items": [
+            {
+                "id": "latency",
+                "icon": "Timer",
+                "targetModel": "FLUX.1 Schnell",
+                "category": "Inference Time",
+                "title": "2x Faster Inference",
+                "description": "0.5s से कम में clocking करते हुए, Klein ने पिछले speed king, Schnell को काफी पीछे छोड़ दिया है, जिससे true interactive framerates सक्षम हो गए हैं।",
+                "metric": "< 0.5s",
+                "colors": {
+                    "text": "text-orange-600",
+                    "bg": "bg-orange-100",
+                    "fill": "fill-orange-600",
+                    "stroke": "stroke-orange-600",
+                    "border": "border-orange-200"
+                },
+                "svgType": "speed"
+            },
+            {
+                "id": "licensing",
+                "icon": "Scale",
+                "targetModel": "Midjourney / DALL-E 3",
+                "category": "Freedom",
+                "title": "Open Apache 2.0",
+                "description": "जबकि अन्य closed APIs हैं, Klein 4B आपको commercial deployment के लिए weights का full ownership देता है।",
+                "metric": "Open Source",
+                "colors": {
+                    "text": "text-green-600",
+                    "bg": "bg-green-100",
+                    "fill": "fill-green-600",
+                    "stroke": "stroke-green-600",
+                    "border": "border-green-200"
+                },
+                "svgType": "cost"
+            },
+            {
+                "id": "vram",
+                "icon": "Microchip",
+                "targetModel": "SD3 Medium",
+                "category": "Efficiency",
+                "title": "Lean 4B Parameter",
+                "description": "Consumer hardware में fit होने के लिए highly distilled, छोटे SD models में अक्सर पाए जाने वाले 'plastic' look के बिना।",
+                "metric": "12GB VRAM",
+                "colors": {
+                    "text": "text-blue-600",
+                    "bg": "bg-blue-100",
+                    "fill": "fill-blue-600",
+                    "stroke": "stroke-blue-600",
+                    "border": "border-blue-200"
+                },
+                "svgType": "vram"
+            },
+            {
+                "id": "versatility",
+                "icon": "Wand2",
+                "targetModel": "Traditional Models",
+                "category": "Workflow",
+                "title": "Unified Edit/Gen",
+                "description": "Inpainting के लिए models switch करने की कोई आवश्यकता नहीं है। Klein natively creation और modification दोनों के context को समझता है।",
+                "metric": "All-in-One",
+                "colors": {
+                    "text": "text-purple-600",
+                    "bg": "bg-purple-100",
+                    "fill": "fill-purple-600",
+                    "stroke": "stroke-purple-600",
+                    "border": "border-purple-200"
+                },
+                "svgType": "language"
+            }
+        ],
+        "footer": {
+            "text1": "H100 PCIe पर मापा गया",
+            "text2": "BFL Official Benchmarks"
+        }
+    },
+    "imagePerformance": {
+        "title": "FLUX.2 Klein Specs",
+        "description": "4B और 9B variants के लिए Technical specifications",
+        "metrics": [
+            {
+                "icon": "Activity",
+                "label": "Steps Required",
+                "value": "4 Steps",
+                "description": "Adversarial Distillation",
+                "highlight": true
+            },
+            {
+                "icon": "Box",
+                "label": "Parameter Count",
+                "value": "4B / 9B",
+                "description": "Dense Transformer",
+                "highlight": false
+            },
+            {
+                "icon": "MonitorDown",
+                "label": "Min VRAM",
+                "value": "13 GB",
+                "description": "Consumer Ready",
+                "highlight": false
+            }
+        ],
+        "ctaText": "Performance Test करें"
+    },
+    "modelTiers": {
+        "title": "Klein Family",
+        "description": "अपनी application के लिए speed और fidelity का सही balance चुनें।",
+        "label": {
+            "modelLabel": "VARIANT",
+            "commingSoon": "Waitlist"
+        },
+        "items": [
+            {
+                "name": "FLUX.2 [klein] 4B",
+                "icon": "Zap",
+                "badge": "Lightning Fast",
+                "description": "Ultimate speedster. 4B parameters, sub-second inference. Edge devices, real-time apps, और commercial scaling के लिए एकदम सही।",
+                "ctaText": "Run 4B Model",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-4b",
+                "isPrimary": true,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] 9B",
+                "icon": "Image",
+                "badge": "High Fidelity",
+                "description": "Quality champion. 9B parameters interactive speeds (approx 1s) बनाए रखते हुए near-Pro level details प्रदान करते हैं।",
+                "ctaText": "Run 9B Model",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] Base",
+                "icon": "Database",
+                "badge": "For Trainers",
+                "description": "Foundational foundation. Undistilled weights जिनमें architecture की पूर्ण latent capability है। LoRAs training और fine-tuning के लिए आदर्श।",
+                "ctaText": "Run Base Model",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            }
+        ],
+        "bottomCta": {
+            "title": "और creative AI की तलाश है?",
+            "description": "Enhanced capabilities और commercial licenses वाले Pro versions सहित FLUX.2 models के full suite को access करें।",
+            "buttonText": "Go to Pro",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    },
+    "cta": {
+        "title": "Zero Setup. Instant Art.",
+        "description": "Downloads और Python environment errors का इंतज़ार क्यों करें? FLUX.2 Klein की शक्ति का अनुभव तुरंत अपने browser में करें। z-image.app infrastructure द्वारा संचालित।",
+        "button": {
+            "text": "Start Generating (< 1s)",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    }
+}

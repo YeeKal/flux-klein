@@ -1,0 +1,49 @@
+{
+    "navigation": {
+        "home": "ホーム",
+        "tools": "ツール",
+        "about": "概要",
+        "contact": "お問い合わせ",
+        "login": "ログイン",
+        "getStarted": "始める"
+    },
+    "seo": {
+        "title": "FLUX.2 Klein オンライン - 0.5秒未満のAI画像生成 | fluxklein.org",
+        "description": "Black Forest Labs 史上最速の FLUX.2 Klein モデルを体験してください。サブセカンド（<0.5秒）で高精細な画像を生成。Apache 2.0 ライセンス (4B)、統合編集機能、コンシューマー向け GPU に最適化されています。今すぐ無料でオンライン試用。",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, 高速AI画像生成, Apache 2.0 AIモデル, インタラクティブ画像生成, サブセカンド推論, 低遅延拡散モデル",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "アップグレード",
+        "account": "アカウント"
+    },
+    "header": {
+        "createLabel": "作成",
+        "galleryLabel": "ギャラリー",
+        "FeaturesLabel": "機能",
+        "switch-language": "言語"
+    },
+    "footer": {
+        "tagline": "瞬時。リアル。無限大。",
+        "copyright": " All rights reserved.",
+        "sections": [
+            {
+                "title": "プロジェクト",
+                "links": []
+            },
+            {
+                "title": "法務",
+                "links": []
+            }
+        ],
+        "friendslinklabel": "リンク",
+        "disclaimer": "免責事項：このアプリケーションは独立したサードパーティツールです。Black Forest Labs との提携、承認、関係はありません。当サービスは、認可されたパブリック API を介して Flux Klein モデルを利用しています。"
+    },
+    "notFound": {
+        "title": "プロンプト失敗",
+        "subTitle": "404：幻覚（ハルシネーション）",
+        "description": "AI は最善を尽くしましたが、このページは潜在空間（Latent Space）に存在しません。削除されたか、最初から存在しなかった可能性があります。",
+        "button": "何かクールなものを生成する"
+    }
+}

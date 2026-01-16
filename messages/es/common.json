@@ -1,0 +1,49 @@
+{
+    "navigation": {
+        "home": "Inicio",
+        "tools": "Herramientas",
+        "about": "Acerca de",
+        "contact": "Contacto",
+        "login": "Iniciar sesión",
+        "getStarted": "Comenzar"
+    },
+    "seo": {
+        "title": "FLUX.2 Klein Online - Generador de Imágenes IA Sub-segundo | fluxklein.org",
+        "description": "Experimenta FLUX.2 Klein, el modelo más rápido de Black Forest Labs. Genera imágenes de alta fidelidad en <0.5s. Licencia Apache 2.0 (4B), capacidades de edición unificadas y optimizado para GPUs de consumo. Pruébalo gratis online.",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Generador de Imágenes IA Rápido, Modelo IA Apache 2.0, Generación de Imágenes Interactiva, Inferencia Sub-segundo, Difusión de Baja Latencia",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "Mejorar",
+        "account": "Cuenta"
+    },
+    "header": {
+        "createLabel": "Crear",
+        "galleryLabel": "Galería",
+        "FeaturesLabel": "Características",
+        "switch-language": "Idioma"
+    },
+    "footer": {
+        "tagline": "Instantáneo. Realista. Ilimitado.",
+        "copyright": " Todos los derechos reservados.",
+        "sections": [
+            {
+                "title": "PROYECTO",
+                "links": []
+            },
+            {
+                "title": "LEGAL",
+                "links": []
+            }
+        ],
+        "friendslinklabel": "AMIGOS",
+        "disclaimer": "Descargo de responsabilidad: Esta aplicación es una herramienta independiente de terceros. No estamos afiliados, respaldados ni conectados con Black Forest Labs. Nuestro servicio utiliza los modelos Flux Klein a través de APIs públicas autorizadas."
+    },
+    "notFound": {
+        "title": "Prompt Fallido",
+        "subTitle": "404: Alucinación",
+        "description": "Nuestra IA hizo todo lo posible, pero esta página no existe en el espacio latente. Podría haber sido eliminada o nunca existió.",
+        "button": "Generar Algo Genial"
+    }
+}

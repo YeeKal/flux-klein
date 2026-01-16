@@ -1,0 +1,501 @@
+{
+    "seo": {
+        "title": "FLUX.2 Klein オンライン - 0.5秒未満のAI画像生成 | fluxklein.org",
+        "description": "Black Forest Labs 史上最速の FLUX.2 Klein モデルを体験してください。サブセカンド（<0.5秒）で高精細な画像を生成。Apache 2.0 ライセンス (4B)、統合編集機能、コンシューマー向け GPU に最適化されています。今すぐ無料でオンライン試用。",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, 高速AI画像生成, Apache 2.0 AIモデル, インタラクティブ画像生成, サブセカンド推論, 低遅延拡散モデル",
+        "ogImage": "https://fluxklein.org/og-flux-klein.webp",
+        "creator": "@blackforestlabs_fan",
+        "structuredData": [
+            {
+                "@context": "https://schema.org",
+                "@type": "SoftwareApplication",
+                "name": "FLUX.2 Klein Online Generator",
+                "applicationCategory": "DesignApplication",
+                "operatingSystem": "Any (Web-based)",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "0",
+                    "priceCurrency": "USD"
+                },
+                "aggregateRating": {
+                    "@type": "AggregateRating",
+                    "ratingValue": "4.9",
+                    "reviewCount": "1840"
+                },
+                "featureList": [
+                    "サブセカンドAI画像生成",
+                    "Text-to-Image および Image-to-Image 対応",
+                    "複数参照画像生成",
+                    "コンシューマー向けGPUで動作",
+                    "オープンウェイトで開発者フレンドリー"
+                ]
+            }
+        ]
+    },
+    "hero": {
+        "eyebrow": "🚀 新リリース：FLUX.2 Klein シリーズ",
+        "titlePrefix": "リアルタイム画像制作 with",
+        "tagline": "FLUX.2-klein で高品質な AI ビジュアルを瞬時に生成・編集 —— インタラクティブなワークフローと開発者統合のために設計されました。",
+        "ctaButton": {
+            "text": "FLUX.2 Klein を試す",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        },
+        "proButtonLable": "他のモデルで生成",
+        "features": [
+            {
+                "icon": "Zap",
+                "text": "サブセカンドの低遅延"
+            },
+            {
+                "icon": "ImageIcon",
+                "text": "フォトリアルな品質"
+            },
+            {
+                "icon": "Layers",
+                "text": "統一された編集機能"
+            }
+        ],
+        "backgroundImage": "https://fluxklein.org/hero-klein-abstract.webp"
+    },
+    "playground": {
+        "imageGenerator": {
+            "quotaLabel": "⚡ Klein クレジット：残り {quota}",
+            "turnstileError": "認証に失敗しました。更新してください。"
+        },
+        "actionButtons": {
+            "wantUnlimited": "より高いスループットが必要ですか？",
+            "noCaptcha": "列をスキップ？",
+            "reset": "クリア",
+            "random": "お任せ",
+            "generating": "蒸留中...",
+            "run": "高速生成",
+            "free": "(無料デモ)",
+            "noLoginRequired": "即時アクセス • 設定不要"
+        },
+        "promptInput": {
+            "placeholder": "サイバーパンクな屋台、ネオンライト、8kシネマティック...",
+            "imageCount": {
+                "one": "1枚",
+                "two": "2枚",
+                "four": "4枚"
+            },
+            "captcha": {
+                "on": "オン",
+                "off": "オフ"
+            }
+        },
+        "imageCard": {
+            "generating": "レンダリング中...",
+            "waiting": "入力待ち...",
+            "downloadImage": "JPGを保存",
+            "downloadHighRes": "PNGを保存",
+            "downloadFailed": "保存エラー"
+        },
+        "resultsGrid": {
+            "prompt": "入力プロンプト：",
+            "generatedImages": "Klein 出力"
+        },
+        "verification": {
+            "title": "人間確認",
+            "description": "無料のサブセカンドアクセスを維持するため、人間であることを確認してください。",
+            "initializing": "セキュリティチャレンジを読み込み中...",
+            "upgradeToSkip": "APIアクセスを取得してスキップ",
+            "signInToSkip": "ログインしてスキップ",
+            "cancel": "キャンセル"
+        },
+        "pricingModal": {
+            "title": {
+                "loggedIn": "制作をスケールアップ",
+                "loggedOut": "より多くの Flux パワーを"
+            },
+            "description": {
+                "loggedIn": "商用統合のために FLUX.2 Klein API にアクセスします。",
+                "loggedOut": "登録して生成履歴を保存し、バッチ処理機能をロック解除します。"
+            },
+            "plans": {
+                "free": {
+                    "title": "ゲスト",
+                    "features": [
+                        {
+                            "icon": "Check",
+                            "text": "[klein] 4B へのアクセス",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "Check",
+                            "text": "標準スピード",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "X",
+                            "text": "透かし入り",
+                            "highlight": false
+                        }
+                    ]
+                },
+                "pro": {
+                    "badge": "パワーユーザー",
+                    "title": "クリエイター",
+                    "features": [
+                        {
+                            "icon": "Zap",
+                            "text": "優先 [klein] 9B アクセス"
+                        },
+                        {
+                            "icon": "Layers",
+                            "text": "高度なインペインティングツール"
+                        },
+                        {
+                            "icon": "Download",
+                            "text": "商用ライセンス権"
+                        }
+                    ],
+                    "cta": "今すぐアップグレード"
+                }
+            },
+            "footer": {
+                "promo": "🔥 ローンチスペシャル：APIクレジット込み",
+                "viewPlans": "料金を見る",
+                "guarantee": "Stripeによる安全な支払い"
+            }
+        }
+    },
+    "imageGallery": {
+        "title": "リアルタイム画像生成例",
+        "description": "FLUX.2-klein によって生成されたリアルな画像の厳選ギャラリー。多様なスタイルと主題におけるプロンプトの正確性、視覚的忠実度、リアルタイムパフォーマンスを紹介します。",
+        "images": [
+            {
+                "src": "https://cdn.fluxklein.org/gallery/stylized-portrait-fox.webp",
+                "alt": "小さな探検家のジャケットを着たキツネの様式化された肖像画、表現力豊かな目、絵画的なイラストスタイル、暖かいオレンジとティールのカラーパレット、柔らかいブラシストローク、詳細な毛皮の質感、風変わりだが高品質"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/anime-girl-1.webp",
+                "alt": "アニメスタイルのイラスト"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/klein-phrase.webp",
+                "alt": "明るく膨らんだフレーズ「KLEIN」は、魅惑的な渦巻き効果を生み出す赤と白の交互のストライプで飾られています"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/fox-on-chair.webp",
+                "alt": "日当たりの良い部屋の木製の椅子に座っているキツネ"
+            }
+        ]
+    },
+    "features": {
+        "title": "なぜ FLUX.2-klein が優れているのか",
+        "description": "FLUX.2-klein は、猛烈な推論速度と柔軟な生成ワークフローを組み合わせることで、インタラクティブな AI ビジュアル体験を再定義します。",
+        "items": [
+            {
+                "icon": "Zap",
+                "title": "サブセカンド推論",
+                "description": "高度な敵対的蒸留技術により、FLUX.2 Klein は H100 で 0.5秒未満の推論時間を達成しました。これにより、入力に合わせて画像が瞬時に変化する真に「インタラクティブ」な体験が可能になります。"
+            },
+            {
+                "icon": "Layers",
+                "title": "統一されたテキストと画像入力",
+                "description": "モデルを切り替えることなく、従来の Text-to-Image、Image-to-Image、およびマルチ参照画像生成をサポートします。"
+            },
+            {
+                "icon": "Cpu",
+                "title": "コンシューマー向けGPUに最適化",
+                "description": "手頃な価格のグラフィックカードで効率的に動作し、エンタープライズハードウェアなしで広くアクセス可能です。"
+            },
+            {
+                "icon": "Scale",
+                "title": "マルチ参照コントロール",
+                "description": "複数の参照画像を使用して出力をガイドし、より正確なスタイルや主題の一貫性を実現します。"
+            },
+            {
+                "icon": "ShieldCheck",
+                "title": "オープンモデルとカスタマイズ",
+                "description": "公式のオープンウェイトリリースにより、FLUX.2-klein はファインチューニング、カスタムワークフロー、研究開発に最適です。"
+            },
+            {
+                "icon": "Repeat",
+                "title": "一貫性のあるマルチショット編集",
+                "description": "Klein は構造的一貫性に優れています。その統一されたアテンションメカニズムにより、編集タスク中に主題を正確に保持できるため、一貫したキャラクター作成や反復的なデザインワークフローに最適です。"
+            }
+        ]
+    },
+    "useCases": {
+        "title": "FLUX.2-klein の実世界アプリケーション",
+        "description": "エンジニア、クリエイター、デザイナーは、速度、柔軟性、マルチモーダルな視覚制御を必要とするワークフローですでに FLUX.2-klein を活用しています。",
+        "scenarios": [
+            {
+                "key": "product-marketing",
+                "shortTitle": "Eコマースビジュアル",
+                "originalTitle": "即時の製品ビジュアル＆キャンペーン素材",
+                "tagline": "写真撮影なしで洗練された製品レンダリングとキャンペーン画像を生成。",
+                "description": "Eコマースチームは、さまざまな照明、背景、コンテキストで製品画像を迅速にプロトタイプ化し、オンラインカタログの時間とコストを削減できます。",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/product-marketing.webp",
+                        "alt": "case1-product-marketing"
+                    }
+                ]
+            },
+            {
+                "key": "mobile-app-design",
+                "shortTitle": "モバイルアプリUIモックアップ",
+                "originalTitle": "リアルなUI＆グラフィックコンセプト",
+                "tagline": "現実世界のテクスチャとブランド要素を備えたデザインモックアップを生成。",
+                "description": "UIデザイナーは、インターフェースのスクリーンショット、アイコン、コンセプトアートをプロンプトから直接ドラフトし、イテレーションサイクルを加速できます。",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/mobile-ui.webp",
+                        "alt": "FLUX.2-klein で生成されたモバイルUIデザインモックアップ"
+                    }
+                ]
+            },
+            {
+                "key": "game-art-prototyping",
+                "shortTitle": "ゲームコンセプトアート",
+                "originalTitle": "ゲーム開発のための高速コンセプトイテレーション",
+                "tagline": "プリプロダクション中にゲームアセットとコンセプトスケッチを迅速に生成。",
+                "description": "ゲームスタジオは、初期のビジョンキャスティングとチームの調整のために、複数のキャラクター、環境、または小道具のバリエーションを作成できます。",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/game-concept.webp",
+                        "alt": "FLUX.2-klein によるゲームコンセプトアート"
+                    }
+                ]
+            },
+            {
+                "key": "educational-content",
+                "shortTitle": "視覚学習教材",
+                "originalTitle": "教育用AI生成イラスト",
+                "tagline": "学習モジュールをサポートする視覚的説明をより速く作成。",
+                "description": "教師やインストラクショナルデザイナーは、図表、イラスト付きの例、視覚的なストーリーテリング要素を数秒で生成できます。",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/education.webp",
+                        "alt": "FLUX.2-klein で作成された教育用ビジュアル"
+                    }
+                ]
+            }
+        ]
+    },
+    "faq": {
+        "title": "FLUX.2 Klein に関するよくある質問",
+        "items": [
+            {
+                "question": "FLUX.2-klein とは何ですか？",
+                "answer": "FLUX.2-klein は、Black Forest Labs がリリースした軽量で超高速な AI 画像生成および編集モデルで、Text-to-Image、Image-to-Image、およびマルチ参照生成をサポートしています。"
+            },
+            {
+                "question": "FLUX.2-klein はどれくらいの速さで画像を生成できますか？",
+                "answer": "最適化されたアーキテクチャと量子化技術のおかげで、FLUX.2-klein は互換性のあるコンシューマー向け GPU でサブセカンド（1秒未満）の時間を実現します。"
+            },
+            {
+                "question": "FLUX.2-klein は画像編集ワークフローをサポートしていますか？",
+                "answer": "はい。統一されたモデルは、スタイル転送、画像バリエーション、参照ビジュアルによるガイド付き生成などの編集ワークフローをサポートしています。"
+            },
+            {
+                "question": "コンシューマーハードウェアで FLUX.2-klein を使用できますか？",
+                "answer": "はい。FLUX.2-klein は、エンタープライズハードウェアなしで 12〜16GB VRAM を搭載したミッドレンジ GPU で効率的に動作するように設計されています。"
+            },
+            {
+                "question": "FLUX.2-klein はオープンソースですか？",
+                "answer": "FLUX.2-klein の特定のバージョンはオープンライセンスの下でリリースされており、ファインチューニング、研究、およびカスタム統合が可能です。"
+            },
+            {
+                "question": "より大きなモデルと比較してどうですか？",
+                "answer": "より大きなモデルはわずかな品質向上を提供する可能性がありますが、FLUX.2-klein は速度と柔軟性を優先しており、インタラクティブでリアルタイムなユースケースに最適です。"
+            },
+            {
+                "question": "FLUX.2-klein を自分のアプリに統合できますか？",
+                "answer": "はい。FLUX.2-klein のオープンウェイトと開発者重視の姿勢は、クリエイティブツールやプラットフォームへの統合に適しています。"
+            },
+            {
+                "question": "FLUX.2-klein はどのような入力をサポートしていますか？",
+                "answer": "モデルはテキストプロンプトと画像参照の両方をサポートしており、制御された視覚出力のためのハイブリッドワークフローを可能にします。"
+            },
+            {
+                "question": "FLUX.2 Klein 4B と 9B の違いは何ですか？",
+                "answer": "主な違いは、サイズと詳細のバランスです。4B モデルは最速かつ軽量で、コンシューマー向けハードウェアに最適化されており、寛容な Apache 2.0 ライセンスの下でリリースされています。9B モデルは、プロ仕様のユースケース向けに高い忠実度とプロンプト遵守性を提供しますが、VRAM がわずかに多く必要です。"
+            },
+            {
+                "question": "FLUX.2 Klein を商用プロジェクトで使用できますか？",
+                "answer": "はい！ FLUX.2 [klein] 4B モデルは Apache 2.0 ライセンスの下でリリースされており、商用利用、変更、配布が明示的に許可されています。9B モデルは FLUX.1 [dev] 非商用ライセンスの下にあります。"
+            },
+            {
+                "question": "「サブセカンド」とは実際にはどれくらい速いのですか？",
+                "answer": "エンタープライズグレードのハードウェア（H100など）では、FLUX.2 Klein は 0.5秒未満で画像を生成できます。ハイエンドのコンシューマー向け GPU（RTX 4090など）では、ほぼ瞬時の結果が得られ、リアルタイムのペイントツールのように感じられます。"
+            },
+            {
+                "question": "インストールせずに FLUX.2 Klein を試せる場所はありますか？",
+                "answer": "今すぐここで試せます！ z-image.app を介してモデルを統合しました。ヒーローセクションまでスクロールしてプロンプトを入力し、生成をクリックするだけで、そのスピードを直接体験できます。"
+            },
+            {
+                "question": "Image-to-Image やインペインティングをサポートしていますか？",
+                "answer": "はい。Klein の画期的な機能の 1 つは、その統一されたアーキテクチャです。インペインティングのために個別のチェックポイントが必要だった以前のモデルとは異なり、Klein は同じモデルの重み内で Text-to-Image と画像編集/インペインティングを処理します。"
+            },
+            {
+                "question": "モデルは ComfyUI と互換性がありますか？",
+                "answer": "はい、コミュニティはすでに ComfyUI を更新し、FLUX.2 アーキテクチャをサポートしています。GGUF または SafeTensors チェックポイントを直接ロードして、ワークフローの構築を開始できます。"
+            }
+        ]
+    },
+    "modelComparison": {
+        "title": "速度の新たなフロンティアを定義",
+        "badge": "パフォーマンスベンチマーク",
+        "description": "FLUX.2 Klein は、遅延と品質のトレードオフを再定義します。前世代の高速モデルと比較してください。",
+        "items": [
+            {
+                "id": "latency",
+                "icon": "Timer",
+                "targetModel": "FLUX.1 Schnell",
+                "category": "推論時間",
+                "title": "2倍の推論速度",
+                "description": "0.5秒未満を記録する Klein は、以前のスピードキングである Schnell を大幅に上回り、真のインタラクティブなフレームレートを実現します。",
+                "metric": "< 0.5秒",
+                "colors": {
+                    "text": "text-orange-600",
+                    "bg": "bg-orange-100",
+                    "fill": "fill-orange-600",
+                    "stroke": "stroke-orange-600",
+                    "border": "border-orange-200"
+                },
+                "svgType": "speed"
+            },
+            {
+                "id": "licensing",
+                "icon": "Scale",
+                "targetModel": "Midjourney / DALL-E 3",
+                "category": "自由",
+                "title": "オープン Apache 2.0",
+                "description": "他社がクローズド API であるのに対し、Klein 4B は商用展開のためのウェイトの完全な所有権を提供します。",
+                "metric": "オープンソース",
+                "colors": {
+                    "text": "text-green-600",
+                    "bg": "bg-green-100",
+                    "fill": "fill-green-600",
+                    "stroke": "stroke-green-600",
+                    "border": "border-green-200"
+                },
+                "svgType": "cost"
+            },
+            {
+                "id": "vram",
+                "icon": "Microchip",
+                "targetModel": "SD3 Medium",
+                "category": "効率",
+                "title": "軽量 4B パラメータ",
+                "description": "コンシューマー向けハードウェアに適合するように高度に蒸留されており、小型の SD モデルによく見られる「プラスチック感」がありません。",
+                "metric": "12GB VRAM",
+                "colors": {
+                    "text": "text-blue-600",
+                    "bg": "bg-blue-100",
+                    "fill": "fill-blue-600",
+                    "stroke": "stroke-blue-600",
+                    "border": "border-blue-200"
+                },
+                "svgType": "vram"
+            },
+            {
+                "id": "versatility",
+                "icon": "Wand2",
+                "targetModel": "従来モデル",
+                "category": "ワークフロー",
+                "title": "統一 編集/生成",
+                "description": "インペインティングのためにモデルを切り替える必要はありません。Klein は作成と修正の両方のコンテキストをネイティブに理解しています。",
+                "metric": "オールインワン",
+                "colors": {
+                    "text": "text-purple-600",
+                    "bg": "bg-purple-100",
+                    "fill": "fill-purple-600",
+                    "stroke": "stroke-purple-600",
+                    "border": "border-purple-200"
+                },
+                "svgType": "language"
+            }
+        ],
+        "footer": {
+            "text1": "H100 PCIe で測定",
+            "text2": "BFL 公式ベンチマーク"
+        }
+    },
+    "imagePerformance": {
+        "title": "FLUX.2 Klein スペック",
+        "description": "4B および 9B バリアントの技術仕様",
+        "metrics": [
+            {
+                "icon": "Activity",
+                "label": "必要ステップ数",
+                "value": "4 ステップ",
+                "description": "敵対的蒸留",
+                "highlight": true
+            },
+            {
+                "icon": "Box",
+                "label": "パラメータ数",
+                "value": "4B / 9B",
+                "description": "Dense Transformer",
+                "highlight": false
+            },
+            {
+                "icon": "MonitorDown",
+                "label": "最小 VRAM",
+                "value": "13 GB",
+                "description": "コンシューマー対応",
+                "highlight": false
+            }
+        ],
+        "ctaText": "今すぐパフォーマンスをテスト"
+    },
+    "modelTiers": {
+        "title": "Klein ファミリー",
+        "description": "アプリケーションに合わせて速度と忠実度の適切なバランスを選択してください。",
+        "label": {
+            "modelLabel": "バリアント",
+            "commingSoon": "ウェイティングリスト"
+        },
+        "items": [
+            {
+                "name": "FLUX.2 [klein] 4B",
+                "icon": "Zap",
+                "badge": "電光石火",
+                "description": "究極のスピードスター。4B パラメータ、サブセカンド推論。エッジデバイス、リアルタイムアプリ、商用スケーリングに最適です。",
+                "ctaText": "4B モデルを実行",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-4b",
+                "isPrimary": true,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] 9B",
+                "icon": "Image",
+                "badge": "高忠実度",
+                "description": "品質のチャンピオン。9B パラメータは、インタラクティブな速度（約1秒）を維持しながら、プロレベルに近い詳細を提供します。",
+                "ctaText": "9B モデルを実行",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] Base",
+                "icon": "Database",
+                "badge": "トレイナー向け",
+                "description": "基礎となる基盤。アーキテクチャの完全な潜在能力を含む蒸留されていないウェイト。LoRA のトレーニングやファインチューニングに最適です。",
+                "ctaText": "Base モデルを実行",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            }
+        ],
+        "bottomCta": {
+            "title": "さらなるクリエイティブAIをお探しですか？",
+            "description": "強化された機能と商用ライセンスを備えた Pro バージョンを含む、FLUX.2 モデルのフルスイートにアクセスしてください。",
+            "buttonText": "Pro へ移動",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    },
+    "cta": {
+        "title": "セットアップ不要。瞬時にアートを。",
+        "description": "ダウンロードや Python 環境エラーを待つ必要はありません。ブラウザですぐに FLUX.2 Klein のパワーを体験してください。z-image.app インフラストラクチャによる提供。",
+        "button": {
+            "text": "生成を開始する (< 1s)",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    }
+}

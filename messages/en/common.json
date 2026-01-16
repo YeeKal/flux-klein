@@ -1,0 +1,41 @@
+{
+    "navigation": {
+        "home": "Home",
+        "tools": "Tools",
+        "about": "About",
+        "contact": "Contact",
+        "login": "Login",
+        "getStarted": "Get Started"
+    },
+    "seo": {
+     "title": "FLUX.2 Klein Online - Sub-Second AI Image Generator | fluxklein.org",
+        "description": "Experience FLUX.2 Klein, Black Forest Labs' fastest model ever. Generate high-fidelity images in <0.5s. Apache 2.0 licensed (4B), unified editing capabilities, and optimized for consumer GPUs. Try it free online.",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Fast AI Image Generator, Apache 2.0 AI Model, Interactive Image Generation, Sub-second Inference, Low Latency Diffusion",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "Upgrade",
+        "account": "Account"
+    },
+    "header": {
+        "createLabel": "Create",
+        "galleryLabel": "Gallery",
+        "FeaturesLabel": "Features",
+        "switch-language": "Language"
+    },
+    "footer": {
+        "tagline": "Instant. Realism. Limitless.",
+        "copyright": " All rights reserved.",
+        "sections": [     ],
+        "friendslinklabel": "FRIENDS",
+        "disclaimer": "Disclaimer: This application is an independent third-party tool. We are not affiliated with, endorsed by, or connected to the Black Forest Labs. Our service utilizes the Flux Klein models via authorized public APIs."
+    },
+
+    "notFound":{
+        "title":"Prompt Failed",
+        "subTitle":"404: Hallucination",
+        "description": "Our AI tried its best, but this page doesn't exist in the latent space. It might have been deleted or never existed",
+        "button": "Generate Something Cool"
+    }
+}

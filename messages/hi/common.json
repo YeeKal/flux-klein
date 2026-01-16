@@ -1,0 +1,49 @@
+{
+    "navigation": {
+        "home": "Home",
+        "tools": "Tools",
+        "about": "About",
+        "contact": "Contact",
+        "login": "Login",
+        "getStarted": "शुरू करें"
+    },
+    "seo": {
+        "title": "FLUX.2 Klein Online - Sub-Second AI Image Generator | fluxklein.org",
+        "description": "FLUX.2 Klein, Black Forest Labs का अब तक का सबसे तेज़ मॉडल, का अनुभव करें। <0.5s में high-fidelity images generate करें। Apache 2.0 licensed (4B), unified editing capabilities, और consumer GPUs के लिए optimized। इसे अभी मुफ़्त में ऑनलाइन आज़माएं।",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Fast AI Image Generator, Apache 2.0 AI Model, Interactive Image Generation, Sub-second Inference, Low Latency Diffusion",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "Upgrade",
+        "account": "Account"
+    },
+    "header": {
+        "createLabel": "Create",
+        "galleryLabel": "Gallery",
+        "FeaturesLabel": "Features",
+        "switch-language": "Language"
+    },
+    "footer": {
+        "tagline": "Instant. Realism. Limitless.",
+        "copyright": " सर्वाधिकार सुरक्षित।",
+        "sections": [
+            {
+                "title": "PROJECT",
+                "links": []
+            },
+            {
+                "title": "LEGAL",
+                "links": []
+            }
+        ],
+        "friendslinklabel": "FRIENDS",
+        "disclaimer": "अस्वीकरण: यह एप्लिकेशन एक स्वतंत्र थर्ड-पार्टी टूल है। हम Black Forest Labs से संबद्ध, समर्थित या जुड़े हुए नहीं हैं। हमारी सेवा अधिकृत सार्वजनिक APIs के माध्यम से Flux Klein models का उपयोग करती है।"
+    },
+    "notFound": {
+        "title": "Prompt Failed",
+        "subTitle": "404: Hallucination",
+        "description": "हमारी AI ने अपनी पूरी कोशिश की, लेकिन यह पेज latent space में मौजूद नहीं है। हो सकता है कि इसे हटा दिया गया हो या यह कभी मौजूद ही न रहा हो",
+        "button": "Generate Something Cool"
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "navigation": {
+        "home": "Startseite",
+        "tools": "Tools",
+        "about": "Über uns",
+        "contact": "Kontakt",
+        "login": "Anmelden",
+        "getStarted": "Loslegen"
+    },
+    "seo": {
+        "title": "FLUX.2 Klein Online - Sub-Sekunden KI Bildgenerator | fluxklein.org",
+        "description": "Erleben Sie FLUX.2 Klein, das schnellste Modell von Black Forest Labs. Generieren Sie High-Fidelity Bilder in <0,5s. Apache 2.0 (4B), unified editing, optimiert für Consumer GPUs. Jetzt kostenlos online testen.",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Schneller KI Bildgenerator, Apache 2.0 KI Modell, Interaktive Bildgenerierung, Sub-Sekunden Inferenz",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "Upgrade",
+        "account": "Konto"
+    },
+    "header": {
+        "createLabel": "Erstellen",
+        "galleryLabel": "Galerie",
+        "FeaturesLabel": "Features",
+        "switch-language": "Sprache"
+    },
+    "footer": {
+        "tagline": "Sofort. Realistisch. Grenzenlos.",
+        "copyright": " Alle Rechte vorbehalten.",
+        "sections": [
+            {
+                "title": "PROJEKT",
+                "links": []
+            },
+            {
+                "title": "RECHTLICHES",
+                "links": []
+            }
+        ],
+        "friendslinklabel": "PARTNER",
+        "disclaimer": "Haftungsausschluss: Diese Anwendung ist ein unabhängiges Drittanbieter-Tool. Wir sind nicht mit Black Forest Labs verbunden. Unser Dienst nutzt die Flux Klein Modelle über autorisierte öffentliche APIs."
+    },
+    "notFound": {
+        "title": "Prompt fehlgeschlagen",
+        "subTitle": "404: Halluzination",
+        "description": "Unsere KI hat ihr Bestes gegeben, aber diese Seite existiert nicht im latenten Raum. Sie wurde möglicherweise gelöscht oder hat nie existiert.",
+        "button": "Etwas Cooles generieren"
+    }
+}

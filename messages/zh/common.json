@@ -1,0 +1,49 @@
+{
+    "navigation": {
+        "home": "首页",
+        "tools": "工具",
+        "about": "关于",
+        "contact": "联系我们",
+        "login": "登录",
+        "getStarted": "开始创作"
+    },
+    "seo": {
+        "title": "FLUX.2 Klein 在线体验 - 亚秒级 AI 绘画生成器 | fluxklein.org",
+        "description": "体验 Black Forest Labs 迄今最快的 FLUX.2 Klein 模型。亚秒级 (<0.5s) 生成高保真图像。Apache 2.0 协议 (4B)，具备统一编辑能力，针对消费级 GPU 优化。立即免费在线试玩。",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, 快速 AI 绘图, Apache 2.0 AI 模型, 交互式图像生成, 亚秒级推理, 低延迟扩散模型",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "升级计划",
+        "account": "我的账户"
+    },
+    "header": {
+        "createLabel": "创作",
+        "galleryLabel": "画廊",
+        "FeaturesLabel": "特性",
+        "switch-language": "语言"
+    },
+    "footer": {
+        "tagline": "即时。写实。无限可能。",
+        "copyright": " 版权所有。",
+        "sections": [
+            {
+                "title": "项目",
+                "links": []
+            },
+            {
+                "title": "法律",
+                "links": []
+            }
+        ],
+        "friendslinklabel": "友情链接",
+        "disclaimer": "免责声明：本应用为独立第三方工具。我们与 Black Forest Labs 无隶属、认可或关联关系。本服务通过授权的公开 API 调用 Flux Klein 模型。"
+    },
+    "notFound": {
+        "title": "提示词失效",
+        "subTitle": "404：幻觉",
+        "description": "我们的 AI 尽力了，但这个页面在潜空间中并不存在。它可能已被删除，或者从未存在过。",
+        "button": "生成点酷的东西"
+    }
+}

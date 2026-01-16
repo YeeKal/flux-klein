@@ -1,0 +1,49 @@
+{
+    "navigation": {
+        "home": "Beranda",
+        "tools": "Alat",
+        "about": "Tentang",
+        "contact": "Kontak",
+        "login": "Masuk",
+        "getStarted": "Mulai"
+    },
+    "seo": {
+        "title": "FLUX.2 Klein Online - Generator Gambar AI Sub-Detik | fluxklein.org",
+        "description": "Rasakan FLUX.2 Klein, model tercepat dari Black Forest Labs. Hasilkan gambar fidelitas tinggi dalam <0.5dtk. Lisensi Apache 2.0 (4B), kemampuan editing terpadu, dan dioptimalkan untuk GPU konsumen. Coba gratis online.",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Generator Gambar AI Cepat, Model AI Apache 2.0, Pembuatan Gambar Interaktif, Inferensi Sub-detik, Difusi Latensi Rendah",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "Tingkatkan",
+        "account": "Akun"
+    },
+    "header": {
+        "createLabel": "Buat",
+        "galleryLabel": "Galeri",
+        "FeaturesLabel": "Fitur",
+        "switch-language": "Bahasa"
+    },
+    "footer": {
+        "tagline": "Instan. Realistis. Tanpa Batas.",
+        "copyright": " Hak Cipta Dilindungi.",
+        "sections": [
+            {
+                "title": "PROYEK",
+                "links": []
+            },
+            {
+                "title": "LEGAL",
+                "links": []
+            }
+        ],
+        "friendslinklabel": "TEMAN",
+        "disclaimer": "Penafian: Aplikasi ini adalah alat pihak ketiga independen. Kami tidak berafiliasi, didukung, atau terhubung dengan Black Forest Labs. Layanan kami menggunakan model Flux Klein melalui API publik resmi."
+    },
+    "notFound": {
+        "title": "Prompt Gagal",
+        "subTitle": "404: Halusinasi",
+        "description": "AI kami mencoba yang terbaik, tetapi halaman ini tidak ada di ruang laten. Mungkin telah dihapus atau tidak pernah ada.",
+        "button": "Buat Sesuatu yang Keren"
+    }
+}

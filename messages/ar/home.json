@@ -1,0 +1,501 @@
+{
+    "seo": {
+        "title": "FLUX.2 Klein Online - مولد صور بالذكاء الاصطناعي فائق السرعة | fluxklein.org",
+        "description": "جرب FLUX.2 Klein، أسرع نموذج من Black Forest Labs. قم بتوليد صور عالية الدقة في <0.5 ثانية. ترخيص Apache 2.0 (4B)، إمكانيات تحرير موحدة، ومُحسّن لوحدات معالجة الرسومات الاستهلاكية. جربه مجانًا عبر الإنترنت.",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, مولد صور ذكاء اصطناعي سريع, نموذج ذكاء اصطناعي Apache 2.0, توليد صور تفاعلي, استدلال في أقل من ثانية, انتشار منخفض الكمون",
+        "ogImage": "https://fluxklein.org/og-flux-klein.webp",
+        "creator": "@blackforestlabs_fan",
+        "structuredData": [
+            {
+                "@context": "https://schema.org",
+                "@type": "SoftwareApplication",
+                "name": "FLUX.2 Klein Online Generator",
+                "applicationCategory": "DesignApplication",
+                "operatingSystem": "Any (Web-based)",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "0",
+                    "priceCurrency": "USD"
+                },
+                "aggregateRating": {
+                    "@type": "AggregateRating",
+                    "ratingValue": "4.9",
+                    "reviewCount": "1840"
+                },
+                "featureList": [
+                    "توليد صور ذكاء اصطناعي في أقل من ثانية",
+                    "دعم تحويل النص إلى صورة وتحويل الصورة إلى صورة",
+                    "توليد متعدد المراجع",
+                    "يعمل على وحدات معالجة الرسومات الاستهلاكية",
+                    "أوزان مفتوحة وصديق للمطورين"
+                ]
+            }
+        ]
+    },
+    "hero": {
+        "eyebrow": "🚀 إصدار جديد: سلسلة FLUX.2 Klein",
+        "titlePrefix": "إنشاء صور في الوقت الفعلي باستخدام",
+        "tagline": "قم بإنشاء وتحرير صور الذكاء الاصطناعي عالية الجودة فورًا باستخدام FLUX.2-klein - مصمم لسير العمل التفاعلي وتكامل المطورين.",
+        "ctaButton": {
+            "text": "جرب FLUX.2 Klein",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        },
+        "proButtonLable": "أنشئ باستخدام نماذج أكثر",
+        "features": [
+            {
+                "icon": "Zap",
+                "text": "كمون أقل من ثانية"
+            },
+            {
+                "icon": "ImageIcon",
+                "text": "جودة واقعية"
+            },
+            {
+                "icon": "Layers",
+                "text": "تحرير موحد"
+            }
+        ],
+        "backgroundImage": "https://fluxklein.org/hero-klein-abstract.webp"
+    },
+    "playground": {
+        "imageGenerator": {
+            "quotaLabel": "⚡ أرصدة Klein: {quota} متبقية",
+            "turnstileError": "فشل التحقق. يرجى التحديث."
+        },
+        "actionButtons": {
+            "wantUnlimited": "تحتاج إلى إنتاجية أعلى؟",
+            "noCaptcha": "تخطي قائمة الانتظار؟",
+            "reset": "مسح",
+            "random": "فاجئني",
+            "generating": "جاري التقطير...",
+            "run": "إنشاء سريع",
+            "free": "(تجريبي مجاني)",
+            "noLoginRequired": "وصول فوري • بدون إعداد"
+        },
+        "promptInput": {
+            "placeholder": "بائع طعام شارع سايبربانك، أضواء نيون، سينمائي 8k...",
+            "imageCount": {
+                "one": "1 صورة",
+                "two": "2 صورتان",
+                "four": "4 صور"
+            },
+            "captcha": {
+                "on": "تشغيل",
+                "off": "إيقاف"
+            }
+        },
+        "imageCard": {
+            "generating": "جاري التصيير...",
+            "waiting": "في انتظار الإدخال...",
+            "downloadImage": "حفظ JPG",
+            "downloadHighRes": "حفظ PNG",
+            "downloadFailed": "فشل الحفظ"
+        },
+        "resultsGrid": {
+            "prompt": "موجه الإدخال:",
+            "generatedImages": "مخرجات Klein"
+        },
+        "verification": {
+            "title": "التحقق البشري",
+            "description": "للحفاظ على الوصول المجاني السريع، يرجى التحقق من أنك إنسان.",
+            "initializing": "تحميل التحدي الأمني...",
+            "upgradeToSkip": "احصل على وصول API للتخطي",
+            "signInToSkip": "سجل الدخول للتخطي",
+            "cancel": "إلغاء"
+        },
+        "pricingModal": {
+            "title": {
+                "loggedIn": "قم بتوسيع إنتاجك",
+                "loggedOut": "احصل على المزيد من قوة Flux"
+            },
+            "description": {
+                "loggedIn": "الوصول إلى FLUX.2 Klein API للتكامل التجاري.",
+                "loggedOut": "سجل لحفظ سجلك وفتح المعالجة المجمعة."
+            },
+            "plans": {
+                "free": {
+                    "title": "ضيف",
+                    "features": [
+                        {
+                            "icon": "Check",
+                            "text": "الوصول إلى [klein] 4B",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "Check",
+                            "text": "سرعة قياسية",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "X",
+                            "text": "بعلامة مائية",
+                            "highlight": false
+                        }
+                    ]
+                },
+                "pro": {
+                    "badge": "POWER USER",
+                    "title": "المبدع",
+                    "features": [
+                        {
+                            "icon": "Zap",
+                            "text": "أولوية الوصول لـ [klein] 9B"
+                        },
+                        {
+                            "icon": "Layers",
+                            "text": "أدوات الرسم الداخلي المتقدمة"
+                        },
+                        {
+                            "icon": "Download",
+                            "text": "حقوق الترخيص التجاري"
+                        }
+                    ],
+                    "cta": "تحديث الآن"
+                }
+            },
+            "footer": {
+                "promo": "🔥 عرض خاص للإطلاق: أرصدة API مشمولة",
+                "viewPlans": "عرض الأسعار",
+                "guarantee": "دفع آمن عبر Stripe"
+            }
+        }
+    },
+    "imageGallery": {
+        "title": "أمثلة على توليد الصور في الوقت الفعلي",
+        "description": "معرض منسق لصور حقيقية تم إنشاؤها بواسطة FLUX.2-klein، تعرض دقة التوجيه، والدقة البصرية، والأداء في الوقت الفعلي عبر أنماط مختلفة.",
+        "images": [
+            {
+                "src": "https://cdn.fluxklein.org/gallery/stylized-portrait-fox.webp",
+                "alt": "صورة منمقة لثعلب يرتدي سترة مستكشف صغيرة، عيون معبرة، أسلوب توضيحي، لوحة ألوان دافئة برتقالية وفيروزية، ضربات فرشاة ناعمة، ملمس فراء مفصل"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/anime-girl-1.webp",
+                "alt": "رسم توضيحي بأسلوب الأنمي"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/klein-phrase.webp",
+                "alt": "عبارة 'KLEIN' المضيئة والقابلة للنفخ مزينة بخطوط حمراء وبيضاء متناوبة تخلق تأثير دوران آسر"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/fox-on-chair.webp",
+                "alt": "ثعلب يجلس على كرسي خشبي في غرفة مشمسة"
+            }
+        ]
+    },
+    "features": {
+        "title": "لماذا يتميز FLUX.2-klein",
+        "description": "يعيد FLUX.2-klein تعريف صور الذكاء الاصطناعي التفاعلية من خلال الجمع بين سرعة الاستدلال المذهلة وسير عمل التوليد المرن.",
+        "items": [
+            {
+                "icon": "Zap",
+                "title": "استدلال في أقل من ثانية",
+                "description": "مدعومًا بالتقطير الخصومي المتقدم، يحقق FLUX.2 Klein أوقات استدلال أقل من 0.5 ثانية على H100s. وهذا يتيح تجربة 'تفاعلية' حقًا."
+            },
+            {
+                "icon": "Layers",
+                "title": "إدخال موحد للنص والصورة",
+                "description": "يدعم تحويل النص إلى صورة الكلاسيكي، وتحويل الصورة إلى صورة، والتوليد متعدد المراجع دون تبديل النماذج."
+            },
+            {
+                "icon": "Cpu",
+                "title": "مُحسّن لوحدات معالجة الرسومات الاستهلاكية",
+                "description": "يعمل بكفاءة على بطاقات الرسوميات ميسورة التكلفة، مما يسمح بوصول أوسع دون الحاجة إلى أجهزة مؤسسية."
+            },
+            {
+                "icon": "Scale",
+                "title": "تحكم متعدد المراجع",
+                "description": "قم بتوجيه المخرجات باستخدام صور مرجعية متعددة لمزيد من دقة الأسلوب أو اتساق الموضوع."
+            },
+            {
+                "icon": "ShieldCheck",
+                "title": "نماذج مفتوحة وتخصيص",
+                "description": "الإصدارات الرسمية للأوزان المفتوحة تجعل FLUX.2-klein مثاليًا للضبط الدقيق، وسير العمل المخصص، والبحث."
+            },
+            {
+                "icon": "Repeat",
+                "title": "تحرير متماسك متعدد اللقطات",
+                "description": "يتفوق Klein في الاتساق الهيكلي. تسمح آلية الانتباه الموحدة الخاصة به بالاحتفاظ الدقيق بالموضوع أثناء مهام التحرير."
+            }
+        ]
+    },
+    "useCases": {
+        "title": "تطبيقات العالم الحقيقي لـ FLUX.2-klein",
+        "description": "يستخدم المهندسون والمبدعون والمصممون بالفعل FLUX.2-klein في سير العمل الذي يتطلب السرعة والمرونة والتحكم البصري متعدد الوسائط.",
+        "scenarios": [
+            {
+                "key": "product-marketing",
+                "shortTitle": "صور التجارة الإلكترونية",
+                "originalTitle": "صور منتجات فورية وأصول الحملات",
+                "tagline": "قم بإنشاء عروض منتجات مصقولة وصور حملات بدون جلسة تصوير.",
+                "description": "يمكن لفرق التجارة الإلكترونية إنشاء نماذج أولية لصور المنتجات بسرعة في إضاءات وخلفيات مختلفة.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/product-marketing.webp",
+                        "alt": "case1-product-marketing"
+                    }
+                ]
+            },
+            {
+                "key": "mobile-app-design",
+                "shortTitle": "نماذج واجهة المستخدم للجوال",
+                "originalTitle": "مفاهيم واجهة مستخدم ورسومات واقعية",
+                "tagline": "قم بإنشاء نماذج تصميم بلمسات حقيقية وعناصر العلامة التجارية.",
+                "description": "يمكن لمصممي واجهة المستخدم صياغة لقطات الشاشة والرموز والفن المفاهيمي مباشرة من الموجهات.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/mobile-ui.webp",
+                        "alt": "نموذج تصميم واجهة مستخدم للجوال تم إنشاؤه باستخدام FLUX.2-klein"
+                    }
+                ]
+            },
+            {
+                "key": "game-art-prototyping",
+                "shortTitle": "الفن المفاهيمي للألعاب",
+                "originalTitle": "تكرار سريع للمفهوم لتطوير الألعاب",
+                "tagline": "قم بإنشاء أصول اللعبة والرسومات المفاهيمية بسرعة أثناء مرحلة ما قبل الإنتاج.",
+                "description": "يمكن لاستوديوهات الألعاب إنتاج أشكال متعددة للشخصيات أو البيئات أو الدعائم للرؤية المبكرة.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/game-concept.webp",
+                        "alt": "فن مفاهيمي للعبة باستخدام FLUX.2-klein"
+                    }
+                ]
+            },
+            {
+                "key": "educational-content",
+                "shortTitle": "مواد تعليمية بصرية",
+                "originalTitle": "رسوم توضيحية مولدة بالذكاء الاصطناعي للتعليم",
+                "tagline": "قم بإنشاء شروحات بصرية لدعم وحدات التعلم بشكل أسرع.",
+                "description": "يمكن للمعلمين إنشاء مخططات وأمثلة مصورة وعناصر سرد بصري في ثوانٍ.",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/education.webp",
+                        "alt": "مرئيات تعليمية تم إنشاؤها باستخدام FLUX.2-klein"
+                    }
+                ]
+            }
+        ]
+    },
+    "faq": {
+        "title": "الأسئلة الشائعة حول FLUX.2 Klein",
+        "items": [
+            {
+                "question": "ما هو FLUX.2-klein؟",
+                "answer": "FLUX.2-klein هو نموذج خفيف الوزن وفائق السرعة لتوليد وتحرير الصور بالذكاء الاصطناعي تم إصداره بواسطة Black Forest Labs."
+            },
+            {
+                "question": "ما مدى سرعة FLUX.2-klein في توليد الصور؟",
+                "answer": "بفضل البنية المحسنة والكمية، يمكن لـ FLUX.2-klein إنتاج صور في وقت أقل من ثانية على وحدات معالجة الرسومات الاستهلاكية المتوافقة."
+            },
+            {
+                "question": "هل يدعم FLUX.2-klein سير عمل تحرير الصور؟",
+                "answer": "نعم — يدعم النموذج الموحد سير العمل مثل نقل النمط، وتنويع الصور، والتوليد الموجه بالصور المرجعية."
+            },
+            {
+                "question": "هل يمكنني استخدام FLUX.2-klein على الأجهزة الاستهلاكية؟",
+                "answer": "نعم. تم تصميم FLUX.2-klein للعمل بكفاءة على وحدات معالجة الرسومات متوسطة المدى بذاكرة VRAM سعة 12-16 جيجابايت."
+            },
+            {
+                "question": "هل FLUX.2-klein مفتوح المصدر؟",
+                "answer": "يتم إصدار نسخ معينة من FLUX.2-klein بموجب تراخيص مفتوحة، مما يسمح بالضبط الدقيق والبحث."
+            },
+            {
+                "question": "كيف يقارن بالنماذج الأكبر؟",
+                "answer": "بينما قد تقدم النماذج الأكبر مكاسب هامشية في الجودة، يعطي FLUX.2-klein الأولوية للسرعة والمرونة."
+            },
+            {
+                "question": "هل يمكنني دمج FLUX.2-klein في تطبيقي؟",
+                "answer": "نعم. الأوزان المفتوحة وتركيز FLUX.2-klein على المطورين يجعله مناسبًا للتكامل."
+            },
+            {
+                "question": "ما المدخلات التي يدعمها FLUX.2-klein؟",
+                "answer": "يدعم النموذج كلاً من الموجهات النصية والمراجع الصورية."
+            },
+            {
+                "question": "ما الفرق بين FLUX.2 Klein 4B و 9B؟",
+                "answer": "الفرق الرئيسي هو التوازن بين الحجم والتفاصيل. نموذج 4B هو الأسرع (Apache 2.0). يقدم نموذج 9B دقة أعلى للمحترفين ولكنه يتطلب ذاكرة VRAM أكثر قليلاً."
+            },
+            {
+                "question": "هل يمكنني استخدام FLUX.2 Klein للمشاريع التجارية؟",
+                "answer": "نعم! تم إصدار نموذج FLUX.2 [klein] 4B بموجب ترخيص Apache 2.0، مما يسمح صراحةً بالاستخدام التجاري."
+            },
+            {
+                "question": "ما مدى سرعة 'أقل من ثانية' حقًا؟",
+                "answer": "على أجهزة المؤسسات (مثل H100s)، أقل من 0.5 ثانية. على وحدات معالجة الرسومات الاستهلاكية المتطورة، يكون فوريًا تقريبًا."
+            },
+            {
+                "question": "أين يمكنني تجربة FLUX.2 Klein دون تثبيت أي شيء؟",
+                "answer": "هنا مباشرة! لقد قمنا بدمج النموذج عبر z-image.app. فقط قم بالتمرير لأعلى وجرب."
+            },
+            {
+                "question": "هل يدعم تحويل الصورة إلى صورة أو الرسم الداخلي؟",
+                "answer": "نعم. يتعامل Klein مع تحويل النص إلى صورة وتحرير الصور/الرسم الداخلي ضمن نفس أوزان النموذج."
+            },
+            {
+                "question": "هل النموذج متوافق مع ComfyUI؟",
+                "answer": "نعم، قام المجتمع بالفعل بتحديث ComfyUI لدعم بنيات FLUX.2."
+            }
+        ]
+    },
+    "modelComparison": {
+        "title": "تحديد حدود السرعة الجديدة",
+        "badge": "مقاييس الأداء",
+        "description": "يعيد FLUX.2 Klein تعريف المقايضة بين الكمون والجودة. قارنه بالجيل السابق.",
+        "items": [
+            {
+                "id": "latency",
+                "icon": "Timer",
+                "targetModel": "FLUX.1 Schnell",
+                "category": "وقت الاستدلال",
+                "title": "استدلال أسرع بمرتين",
+                "description": "بأقل من 0.5 ثانية، يتفوق Klein بشكل كبير على Schnell، مما يتيح معدلات إطارات تفاعلية حقيقية.",
+                "metric": "< 0.5 ثانية",
+                "colors": {
+                    "text": "text-orange-600",
+                    "bg": "bg-orange-100",
+                    "fill": "fill-orange-600",
+                    "stroke": "stroke-orange-600",
+                    "border": "border-orange-200"
+                },
+                "svgType": "speed"
+            },
+            {
+                "id": "licensing",
+                "icon": "Scale",
+                "targetModel": "Midjourney / DALL-E 3",
+                "category": "الحرية",
+                "title": "Apache 2.0 مفتوح",
+                "description": "على عكس واجهات برمجة التطبيقات المغلقة، يمنحك Klein 4B الملكية الكاملة للأوزان.",
+                "metric": "Open Source",
+                "colors": {
+                    "text": "text-green-600",
+                    "bg": "bg-green-100",
+                    "fill": "fill-green-600",
+                    "stroke": "stroke-green-600",
+                    "border": "border-green-200"
+                },
+                "svgType": "cost"
+            },
+            {
+                "id": "vram",
+                "icon": "Microchip",
+                "targetModel": "SD3 Medium",
+                "category": "الكفاءة",
+                "title": "معاملات 4B رشيقة",
+                "description": "مقطر للغاية ليناسب الأجهزة الاستهلاكية دون المظهر 'البلاستيكي'.",
+                "metric": "12GB VRAM",
+                "colors": {
+                    "text": "text-blue-600",
+                    "bg": "bg-blue-100",
+                    "fill": "fill-blue-600",
+                    "stroke": "stroke-blue-600",
+                    "border": "border-blue-200"
+                },
+                "svgType": "vram"
+            },
+            {
+                "id": "versatility",
+                "icon": "Wand2",
+                "targetModel": "النماذج التقليدية",
+                "category": "سير العمل",
+                "title": "تحرير/توليد موحد",
+                "description": "لا حاجة لتبديل النماذج للرسم الداخلي. يفهم Klein السياق بشكل طبيعي.",
+                "metric": "الكل في واحد",
+                "colors": {
+                    "text": "text-purple-600",
+                    "bg": "bg-purple-100",
+                    "fill": "fill-purple-600",
+                    "stroke": "stroke-purple-600",
+                    "border": "border-purple-200"
+                },
+                "svgType": "language"
+            }
+        ],
+        "footer": {
+            "text1": "تم القياس على H100 PCIe",
+            "text2": "مقاييس BFL الرسمية"
+        }
+    },
+    "imagePerformance": {
+        "title": "مواصفات FLUX.2 Klein",
+        "description": "المواصفات الفنية لمتغيرات 4B و 9B",
+        "metrics": [
+            {
+                "icon": "Activity",
+                "label": "الخطوات المطلوبة",
+                "value": "4 خطوات",
+                "description": "التقطير الخصومي",
+                "highlight": true
+            },
+            {
+                "icon": "Box",
+                "label": "عدد المعاملات",
+                "value": "4B / 9B",
+                "description": "Dense Transformer",
+                "highlight": false
+            },
+            {
+                "icon": "MonitorDown",
+                "label": "الحد الأدنى VRAM",
+                "value": "13 جيجابايت",
+                "description": "جاهز للمستهلك",
+                "highlight": false
+            }
+        ],
+        "ctaText": "اختبار الأداء"
+    },
+    "modelTiers": {
+        "title": "عائلة Klein",
+        "description": "اختر التوازن الصحيح بين السرعة والدقة.",
+        "label": {
+            "modelLabel": "المتغير",
+            "commingSoon": "قائمة الانتظار"
+        },
+        "items": [
+            {
+                "name": "FLUX.2 [klein] 4B",
+                "icon": "Zap",
+                "badge": "سريع كالبرق",
+                "description": "السرعة القصوى. 4B معاملات، استدلال في أقل من ثانية. مثالي للتطبيقات في الوقت الفعلي.",
+                "ctaText": "تشغيل نموذج 4B",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-4b",
+                "isPrimary": true,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] 9B",
+                "icon": "Image",
+                "badge": "عالي الدقة",
+                "description": "بطل الجودة. 9B معاملات تقدم تفاصيل بمستوى المحترفين بسرعات تفاعلية.",
+                "ctaText": "تشغيل نموذج 9B",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] Base",
+                "icon": "Database",
+                "badge": "للمدربين",
+                "description": "الأساس. أوزان غير مقطرة. مثالي لتدريب LoRA.",
+                "ctaText": "تشغيل نموذج Base",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            }
+        ],
+        "bottomCta": {
+            "title": "تبحث عن المزيد من الذكاء الاصطناعي الإبداعي؟",
+            "description": "الوصول إلى مجموعة نماذج FLUX.2 الكاملة، بما في ذلك إصدارات Pro.",
+            "buttonText": "اذهب إلى Pro",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    },
+    "cta": {
+        "title": "بدون إعداد. فن فوري.",
+        "description": "لماذا تنتظر التحميل؟ جرب قوة FLUX.2 Klein فورًا في متصفحك.",
+        "button": {
+            "text": "ابدأ الإنشاء (< 1 ثانية)",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    }
+}

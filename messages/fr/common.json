@@ -1,0 +1,49 @@
+{
+    "navigation": {
+        "home": "Accueil",
+        "tools": "Outils",
+        "about": "À propos",
+        "contact": "Contact",
+        "login": "Connexion",
+        "getStarted": "C'est parti"
+    },
+    "seo": {
+        "title": "FLUX.2 Klein en ligne - Générateur d'images IA sub-seconde | fluxklein.org",
+        "description": "Découvrez FLUX.2 Klein, le modèle le plus rapide de Black Forest Labs. Générez des images haute fidélité en <0,5s. Licence Apache 2.0 (4B), capacités d'édition unifiées, optimisé pour GPU grand public. Essayez gratuitement en ligne.",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Générateur d'images IA rapide, Modèle IA Apache 2.0, Génération d'images interactive, Inférence sub-seconde, Diffusion à faible latence",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "Mettre à niveau",
+        "account": "Compte"
+    },
+    "header": {
+        "createLabel": "Créer",
+        "galleryLabel": "Galerie",
+        "FeaturesLabel": "Fonctionnalités",
+        "switch-language": "Langue"
+    },
+    "footer": {
+        "tagline": "Instantané. Réaliste. Illimité.",
+        "copyright": " Tous droits réservés.",
+        "sections": [
+            {
+                "title": "PROJET",
+                "links": []
+            },
+            {
+                "title": "ADRESSE LÉGALE",
+                "links": []
+            }
+        ],
+        "friendslinklabel": "AMIS",
+        "disclaimer": "Avis de non-responsabilité : Cette application est un outil tiers indépendant. Nous ne sommes pas affiliés, approuvés par ou liés à Black Forest Labs. Notre service utilise les modèles Flux Klein via des API publiques autorisées."
+    },
+    "notFound": {
+        "title": "Échec du Prompt",
+        "subTitle": "404 : Hallucination",
+        "description": "Notre IA a fait de son mieux, mais cette page n'existe pas dans l'espace latent. Elle a peut-être été supprimée ou n'a jamais existé.",
+        "button": "Générer quelque chose de cool"
+    }
+}

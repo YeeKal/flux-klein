@@ -1,0 +1,501 @@
+{
+    "seo": {
+        "title": "FLUX.2 Klein অনলাইন - সাব-সেকেন্ড AI ইমেজ জেনারেটর | fluxklein.org",
+        "description": "FLUX.2 Klein-এর অভিজ্ঞতা নিন, Black Forest Labs-এর দ্রুততম মডেল। <0.5 সেকেন্ডে উচ্চ-মানের ছবি তৈরি করুন। Apache 2.0 লাইসেন্স (4B), ইউনিফাইড এডিটিং ক্ষমতা এবং কনজিউমার GPU-এর জন্য অপ্টিমাইজ করা। অনলাইনে বিনামূল্যে চেষ্টা করুন।",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, Fast AI Image Generator, Apache 2.0 AI Model, Interactive Image Generation, Sub-second Inference, Low Latency Diffusion",
+        "ogImage": "https://fluxklein.org/og-flux-klein.webp",
+        "creator": "@blackforestlabs_fan",
+        "structuredData": [
+            {
+                "@context": "https://schema.org",
+                "@type": "SoftwareApplication",
+                "name": "FLUX.2 Klein Online Generator",
+                "applicationCategory": "DesignApplication",
+                "operatingSystem": "Any (Web-based)",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "0",
+                    "priceCurrency": "USD"
+                },
+                "aggregateRating": {
+                    "@type": "AggregateRating",
+                    "ratingValue": "4.9",
+                    "reviewCount": "1840"
+                },
+                "featureList": [
+                    "সাব-সেকেন্ড AI ইমেজ জেনারেশন",
+                    "Text-to-Image এবং Image-to-Image সাপোর্ট",
+                    "মাল্টি-রেফারেন্স জেনারেশন",
+                    "কনজিউমার GPU-তে চলে",
+                    "ওপেন-ওয়েট এবং ডেভেলপার-ফ্রেন্ডলি"
+                ]
+            }
+        ]
+    },
+    "hero": {
+        "eyebrow": "🚀 নতুন রিলিজ: FLUX.2 Klein সিরিজ",
+        "titlePrefix": "রিয়েল-টাইম ইমেজ তৈরি করুন",
+        "tagline": "FLUX.2-klein-এর সাথে অবিলম্বে উচ্চ-মানের AI ভিজ্যুয়াল তৈরি এবং এডিট করুন – ইন্টারেক্টিভ ওয়ার্কফ্লো এবং ডেভেলপার ইন্টিগ্রেশনের জন্য ডিজাইন করা হয়েছে।",
+        "ctaButton": {
+            "text": "FLUX.2 Klein চেষ্টা করুন",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        },
+        "proButtonLable": "আরও মডেলের সাথে জেনারেট করুন",
+        "features": [
+            {
+                "icon": "Zap",
+                "text": "সাব-সেকেন্ড ল্যাটেন্সি"
+            },
+            {
+                "icon": "ImageIcon",
+                "text": "ফটোরিয়ালিস্টিক কোয়ালিটি"
+            },
+            {
+                "icon": "Layers",
+                "text": "ইউনিফাইড এডিটিং"
+            }
+        ],
+        "backgroundImage": "https://fluxklein.org/hero-klein-abstract.webp"
+    },
+    "playground": {
+        "imageGenerator": {
+            "quotaLabel": "⚡ Klein ক্রেডিট: {quota} বাকি আছে",
+            "turnstileError": "যাচাইকরণ ব্যর্থ হয়েছে। অনুগ্রহ করে রিফ্রেশ করুন।"
+        },
+        "actionButtons": {
+            "wantUnlimited": "উচ্চ থ্রুপুট প্রয়োজন?",
+            "noCaptcha": "কিউ এড়িয়ে যাবেন?",
+            "reset": "মুছে ফেলুন",
+            "random": "সারপ্রাইজ মি",
+            "generating": "প্রসেসিং...",
+            "run": "দ্রুত জেনারেট করুন",
+            "free": "(বিনামূল্যে ডেমো)",
+            "noLoginRequired": "তাৎক্ষণিক অ্যাক্সেস • কোন সেটআপ নেই"
+        },
+        "promptInput": {
+            "placeholder": "একজন সাইবারপাঙ্ক স্ট্রিট ফুড বিক্রেতা, নিয়ন লাইট, সিনেমাটিক 8k...",
+            "imageCount": {
+                "one": "1 ছবি",
+                "two": "2 ছবি",
+                "four": "4 ছবি"
+            },
+            "captcha": {
+                "on": "চালু",
+                "off": "বন্ধ"
+            }
+        },
+        "imageCard": {
+            "generating": "রেন্ডারিং...",
+            "waiting": "ইনপুটের জন্য অপেক্ষা করা হচ্ছে...",
+            "downloadImage": "JPG সেভ করুন",
+            "downloadHighRes": "PNG সেভ করুন",
+            "downloadFailed": "সেভ করতে ত্রুটি"
+        },
+        "resultsGrid": {
+            "prompt": "ইনপুট প্রম্পট:",
+            "generatedImages": "Klein আউটপুট"
+        },
+        "verification": {
+            "title": "হিউম্যান ভেরিফিকেশন",
+            "description": "ফ্রি সাব-সেকেন্ড অ্যাক্সেস বজায় রাখতে, অনুগ্রহ করে যাচাই করুন যে আপনি মানুষ।",
+            "initializing": "সিকিউরিটি চ্যালেঞ্জ লোড হচ্ছে...",
+            "upgradeToSkip": "স্কিপ করতে API অ্যাক্সেস পান",
+            "signInToSkip": "স্কিপ করতে সাইন ইন করুন",
+            "cancel": "বাতিল"
+        },
+        "pricingModal": {
+            "title": {
+                "loggedIn": "আপনার প্রোডাকশন স্কেল করুন",
+                "loggedOut": "আরও Flux পাওয়ার পান"
+            },
+            "description": {
+                "loggedIn": "কমার্শিয়াল ইন্টিগ্রেশনের জন্য FLUX.2 Klein API অ্যাক্সেস করুন।",
+                "loggedOut": "আপনার হিস্ট্রি সেভ করতে এবং ব্যাচ প্রসেসিং আনলক করতে সাইন আপ করুন।"
+            },
+            "plans": {
+                "free": {
+                    "title": "গেস্ট",
+                    "features": [
+                        {
+                            "icon": "Check",
+                            "text": "[klein] 4B অ্যাক্সেস",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "Check",
+                            "text": "স্ট্যান্ডার্ড স্পিড",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "X",
+                            "text": "ওয়াটারমার্কড",
+                            "highlight": false
+                        }
+                    ]
+                },
+                "pro": {
+                    "badge": "POWER USER",
+                    "title": "ক্রিয়েটর",
+                    "features": [
+                        {
+                            "icon": "Zap",
+                            "text": "প্রায়োরিটি [klein] 9B অ্যাক্সেস"
+                        },
+                        {
+                            "icon": "Layers",
+                            "text": "অ্যাডভান্সড In-painting টুলস"
+                        },
+                        {
+                            "icon": "Download",
+                            "text": "কমার্শিয়াল লাইসেন্স রাইটস"
+                        }
+                    ],
+                    "cta": "এখন আপগ্রেড করুন"
+                }
+            },
+            "footer": {
+                "promo": "🔥 লঞ্চ স্পেশাল: API ক্রেডিট অন্তর্ভুক্ত",
+                "viewPlans": "মূল্য দেখুন",
+                "guarantee": "নিরাপদ Stripe পেমেন্ট"
+            }
+        }
+    },
+    "imageGallery": {
+        "title": "রিয়েল-টাইম ইমেজ জেনারেশনের উদাহরণ",
+        "description": "FLUX.2-klein দ্বারা জেনারেট করা বাস্তব ইমেজের একটি কিউরেটেড গ্যালারি, যা বিভিন্ন স্টাইলে প্রম্পট নির্ভুলতা, ভিজ্যুয়াল বিশ্বস্ততা এবং রিয়েল-টাইম পারফরম্যান্স প্রদর্শন করে।",
+        "images": [
+            {
+                "src": "https://cdn.fluxklein.org/gallery/stylized-portrait-fox.webp",
+                "alt": "একটি ছোট এক্সপ্লোরার জ্যাকেট পরা একটি শিয়ালের স্টাইলাইজড প্রতিকৃতি, অভিব্যক্তিপূর্ণ চোখ, পেইন্টারলি ইলাস্ট্রেশন স্টাইল, উষ্ণ কমলা এবং টিল রঙের প্যালেট, নরম ব্রাশ স্ট্রোক, বিস্তারিত পশম টেক্সচার"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/anime-girl-1.webp",
+                "alt": "একটি অ্যানিমে স্টাইল ইলাস্ট্রেশন"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/klein-phrase.webp",
+                "alt": "উজ্জ্বল, ইনফ্ল্যাটেবল শব্দগুচ্ছ 'KLEIN' পর্যায়ক্রমে লাল এবং সাদা স্ট্রাইপ দিয়ে সাজানো যা একটি চিত্তাকর্ষক ঘূর্ণায়মান প্রভাব তৈরি করে"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/fox-on-chair.webp",
+                "alt": "একটি শিয়াল রৌদ্রোজ্জ্বল ঘরে কাঠের চেয়ারে বসে আছে"
+            }
+        ]
+    },
+    "features": {
+        "title": "কেন FLUX.2-klein সেরা",
+        "description": "FLUX.2-klein নমনীয় জেনারেশন ওয়ার্কফ্লোর সাথে দ্রুত ইনফারেন্স গতিকে একত্রিত করে ইন্টারেক্টিভ AI ভিজ্যুয়ালকে পুনরায় সংজ্ঞায়িত করে।",
+        "items": [
+            {
+                "icon": "Zap",
+                "title": "সাব-সেকেন্ড ইনফারেন্স",
+                "description": "অ্যাডভান্সড অ্যাডভারসারিয়াল ডিস্টিলেশন দ্বারা চালিত, FLUX.2 Klein H100s-এ 0.5 সেকেন্ডের কম ইনফারেন্স টাইম অর্জন করে। এটি একটি সত্যই 'ইন্টারেক্টিভ' অভিজ্ঞতা সক্ষম করে।"
+            },
+            {
+                "icon": "Layers",
+                "title": "ইউনিফাইড টেক্সট এবং ইমেজ ইনপুট",
+                "description": "মডেল পরিবর্তন না করেই ক্লাসিক Text-to-Image, Image-to-Image, এবং মাল্টি-রেফারেন্স জেনারেশন সাপোর্ট করে।"
+            },
+            {
+                "icon": "Cpu",
+                "title": "কনজিউমার GPU-এর জন্য অপ্টিমাইজড",
+                "description": "সাশ্রয়ী মূল্যের গ্রাফিক্স কার্ডে দক্ষতার সাথে চলে, এন্টারপ্রাইজ হার্ডওয়্যার ছাড়াই ব্যাপক অ্যাক্সেসের অনুমতি দেয়।"
+            },
+            {
+                "icon": "Scale",
+                "title": "মাল্টি-রেফারেন্স কন্ট্রোল",
+                "description": "অধিক স্টাইল নির্ভুলতা বা সাবজেক্ট কনসিস্টেন্সির জন্য একাধিক রেফারেন্স ইমেজ ব্যবহার করে আউটপুট গাইড করুন।"
+            },
+            {
+                "icon": "ShieldCheck",
+                "title": "ওপেন মডেল এবং কাস্টমাইজেশন",
+                "description": "অফিসিয়াল ওপেন-ওয়েট রিলিজ FLUX.2-klein-কে ফাইন-টিউনিং, কাস্টম ওয়ার্কফ্লো এবং গবেষণার জন্য আদর্শ করে তোলে।"
+            },
+            {
+                "icon": "Repeat",
+                "title": "সামঞ্জস্যপূর্ণ মাল্টি-শট এডিটিং",
+                "description": "Klein স্ট্রাকচারাল কনসিস্টেন্সিতে সেরা। এর ইউনিফাইড অ্যাটেনশন মেকানিজম এডিটিং টাস্কের সময় সুনির্দিষ্ট সাবজেক্ট রিটেনশনের অনুমতি দেয়।"
+            }
+        ]
+    },
+    "useCases": {
+        "title": "বাস্তব-বিশ্বে FLUX.2-klein অ্যাপ্লিকেশন",
+        "description": "ইঞ্জিনিয়ার, ক্রিয়েটর এবং ডিজাইনাররা ইতিমধ্যেই FLUX.2-klein ব্যবহার করছেন এমন ওয়ার্কফ্লোতে যা গতি, নমনীয়তা এবং মাল্টি-মডেল ভিজ্যুয়াল কন্ট্রোলের চাহিদা রাখে।",
+        "scenarios": [
+            {
+                "key": "product-marketing",
+                "shortTitle": "ই-কমার্স ভিজ্যুয়াল",
+                "originalTitle": "তাৎক্ষণিক প্রোডাক্ট ভিজ্যুয়াল এবং ক্যাম্পেইন অ্যাসেট",
+                "tagline": "ফটোশুট ছাড়াই পলিশ করা প্রোডাক্ট রেন্ডার এবং ক্যাম্পেইন ইমেজ তৈরি করুন।",
+                "description": "ই-কমার্স টিমগুলি বিভিন্ন আলো এবং পটভূমিতে প্রোডাক্ট ইমেজের প্রোটোটাইপ দ্রুত তৈরি করতে পারে।",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/product-marketing.webp",
+                        "alt": "case1-product-marketing"
+                    }
+                ]
+            },
+            {
+                "key": "mobile-app-design",
+                "shortTitle": "মোবাইল UI মকআপ",
+                "originalTitle": "বাস্তবসম্মত UI এবং গ্রাফিক কনসেপ্ট",
+                "tagline": "বাস্তব-বিশ্বের টেক্সচার এবং ব্র্যান্ডিং উপাদানগুলির সাথে ডিজাইন মকআপ তৈরি করুন।",
+                "description": "UI ডিজাইনাররা ইটারেশন সাইকেল দ্রুত করতে সরাসরি প্রম্পট থেকে ইন্টারফেস স্ক্রিনশট, আইকন এবং কনসেপ্ট আর্ট ড্রাফ্ট করতে পারেন।",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/mobile-ui.webp",
+                        "alt": "FLUX.2-klein দিয়ে তৈরি মোবাইল UI ডিজাইন মকআপ"
+                    }
+                ]
+            },
+            {
+                "key": "game-art-prototyping",
+                "shortTitle": "গেম কনসেপ্ট আর্ট",
+                "originalTitle": "গেম ডেভেলপমেন্টের জন্য দ্রুত কনসেপ্ট ইটারেশন",
+                "tagline": "প্রি-প্রোডাকশনের সময় গেম অ্যাসেট এবং কনসেপ্ট স্কেচ দ্রুত তৈরি করুন।",
+                "description": "গেম স্টুডিওগুলি প্রাথমিক দর্শনের জন্য একাধিক ক্যারেক্টার, পরিবেশ বা প্রপ ভেরিয়েশন তৈরি করতে পারে।",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/game-concept.webp",
+                        "alt": "FLUX.2-klein দিয়ে গেম কনসেপ্ট আর্ট"
+                    }
+                ]
+            },
+            {
+                "key": "educational-content",
+                "shortTitle": "ভিজ্যুয়াল লার্নিং ম্যাটেরিয়ালস",
+                "originalTitle": "শিক্ষার জন্য AI-জেনারেটেড ইলাস্ট্রেশন",
+                "tagline": "লার্নিং মডিউলগুলিকে দ্রুত সাপোর্ট করার জন্য ভিজ্যুয়াল ব্যাখ্যা তৈরি করুন।",
+                "description": "শিক্ষকরা কয়েক সেকেন্ডের মধ্যে ডায়াগ্রাম, সচিত্র উদাহরণ এবং ভিজ্যুয়াল স্টোরিটেলিং উপাদান তৈরি করতে পারেন।",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/education.webp",
+                        "alt": "FLUX.2-klein দিয়ে তৈরি শিক্ষামূলক ভিজ্যুয়াল"
+                    }
+                ]
+            }
+        ]
+    },
+    "faq": {
+        "title": "FLUX.2 Klein সম্পর্কে সাধারণ প্রশ্ন",
+        "items": [
+            {
+                "question": "FLUX.2-klein কি?",
+                "answer": "FLUX.2-klein হল Black Forest Labs দ্বারা রিলিজ করা একটি হালকা, আল্ট্রা-ফাস্ট AI ইমেজ জেনারেশন এবং এডিটিং মডেল।"
+            },
+            {
+                "question": "FLUX.2-klein কত দ্রুত ইমেজ তৈরি করতে পারে?",
+                "answer": "অপ্টিমাইজ করা আর্কিটেকচার এবং কোয়ান্টাইজেশনের কারণে, FLUX.2-klein সামঞ্জস্যপূর্ণ কনজিউমার GPU-তে সাব-সেকেন্ড সময়ে ইমেজ তৈরি করতে পারে।"
+            },
+            {
+                "question": "FLUX.2-klein কি ইমেজ এডিটিং ওয়ার্কফ্লো সাপোর্ট করে?",
+                "answer": "হ্যাঁ — ইউনিফাইড মডেল স্টাইল ট্রান্সফার, ইমেজ ভেরিয়েশন এবং রেফারেন্স ভিজ্যুয়াল দ্বারা গাইড করা জেনারেশনের মতো এডিটিং ওয়ার্কফ্লো সাপোর্ট করে।"
+            },
+            {
+                "question": "আমি কি কনজিউমার হার্ডওয়্যারে FLUX.2-klein ব্যবহার করতে পারি?",
+                "answer": "হ্যাঁ। FLUX.2-klein 12–16GB VRAM সহ মিড-রেঞ্জ GPU-তে দক্ষতার সাথে চলার জন্য ডিজাইন করা হয়েছে।"
+            },
+            {
+                "question": "FLUX.2-klein কি ওপেন সোর্স?",
+                "answer": "FLUX.2-klein-এর নির্দিষ্ট সংস্করণগুলি ওপেন লাইসেন্সের অধীনে রিলিজ করা হয়েছে, যা ফাইন-টিউনিং এবং গবেষণার অনুমতি দেয়।"
+            },
+            {
+                "question": "এটি বড় মডেলের সাথে কীভাবে তুলনা করে?",
+                "answer": "যদিও বড় মডেলগুলি সামান্য ভালো বা প্রান্তিক মানের লাভ দিতে পারে, FLUX.2-klein গতি এবং নমনীয়তাকে অগ্রাধিকার দেয়।"
+            },
+            {
+                "question": "আমি কি আমার অ্যাপে FLUX.2-klein ইন্টিগ্রেট করতে পারি?",
+                "answer": "হ্যাঁ। FLUX.2-klein-এর ওপেন ওয়েট এবং ডেভেলপার ফোকাস এটিকে ইন্টিগ্রেশনের জন্য উপযুক্ত করে তোলে।"
+            },
+            {
+                "question": "FLUX.2-klein কোন ইনপুট সাপোর্ট করে?",
+                "answer": "মডেলটি টেক্সট প্রম্পট এবং ইমেজ রেফারেন্স উভয়ই সাপোর্ট করে।"
+            },
+            {
+                "question": "FLUX.2 Klein 4B এবং 9B-এর মধ্যে পার্থক্য কী?",
+                "answer": "প্রধান পার্থক্য হল আকার এবং বিস্তারিতের মধ্যে ভারসাম্য। 4B মডেলটি সবচেয়ে দ্রুত (Apache 2.0)। 9B মডেল পেশাদারদের জন্য উচ্চ ফিডেলিটি অফার করে কিন্তু একটু বেশি VRAM প্রয়োজন।"
+            },
+            {
+                "question": "আমি কি কমার্শিয়াল প্রজেক্টের জন্য FLUX.2 Klein ব্যবহার করতে পারি?",
+                "answer": "হ্যাঁ! FLUX.2 [klein] 4B মডেলটি Apache 2.0 লাইসেন্সের অধীনে রিলিজ করা হয়েছে, যা স্পষ্টভাবে কমার্শিয়াল ব্যবহারের অনুমতি দেয়।"
+            },
+            {
+                "question": "'সাব-সেকেন্ড' আসলে কতটা দ্রুত?",
+                "answer": "এন্টারপ্রাইজ হার্ডওয়্যারে (যেমন H100s), 0.5 সেকেন্ডের কম। হাই-এন্ড কনজিউমার GPU-তে (যেমন RTX 4090), প্রায় তাৎক্ষণিক।"
+            },
+            {
+                "question": "আমি কোনো কিছু ইনস্টল না করে FLUX.2 Klein কোথায় চেষ্টা করতে পারি?",
+                "answer": "ঠিক এখানেই! আমরা z-image.app-এর মাধ্যমে মডেলটি ইন্টিগ্রেট করেছি। শুধু উপরে স্ক্রোল করুন এবং চেষ্টা করুন।"
+            },
+            {
+                "question": "এটি কি image-to-image বা inpainting সাপোর্ট করে?",
+                "answer": "হ্যাঁ। Klein একই মডেল ওয়েটের মধ্যে text-to-image এবং ইমেজ এডিটিং/inpainting হ্যান্ডেল করে।"
+            },
+            {
+                "question": "মডেলটি কি ComfyUI-এর সাথে সামঞ্জস্যপূর্ণ?",
+                "answer": "হ্যাঁ, কমিউনিটি ইতিমধ্যেই FLUX.2 আর্কিটেকচার সাপোর্ট করার জন্য ComfyUI আপডেট করেছে।"
+            }
+        ]
+    },
+    "modelComparison": {
+        "title": "গতির নতুন সীমানা",
+        "badge": "পারফরমেন্স বেঞ্চমার্ক",
+        "description": "FLUX.2 Klein ল্যাটেন্সি এবং কোয়ালিটির মধ্যে ট্রেড-অফকে পুনরায় সংজ্ঞায়িত করে। আগের প্রজন্মের সাথে তুলনা করুন।",
+        "items": [
+            {
+                "id": "latency",
+                "icon": "Timer",
+                "targetModel": "FLUX.1 Schnell",
+                "category": "ইনফারেন্স টাইম",
+                "title": "2x দ্রুত ইনফারেন্স",
+                "description": "0.5 সেকেন্ডের কম সময়ে, Klein পূর্ববর্তী Schnell-কে উল্লেখযোগ্যভাবে ছাড়িয়ে গেছে, যা সত্য ইন্টারেক্টিভ ফ্রেমরেট সক্ষম করে।",
+                "metric": "< 0.5s",
+                "colors": {
+                    "text": "text-orange-600",
+                    "bg": "bg-orange-100",
+                    "fill": "fill-orange-600",
+                    "stroke": "stroke-orange-600",
+                    "border": "border-orange-200"
+                },
+                "svgType": "speed"
+            },
+            {
+                "id": "licensing",
+                "icon": "Scale",
+                "targetModel": "Midjourney / DALL-E 3",
+                "category": "স্বাধীনতা",
+                "title": "উন্মুক্ত Apache 2.0",
+                "description": "ক্লোজড API-এর বিপরীতে, Klein 4B আপনাকে ওয়েটের সম্পূর্ণ মালিকানা দেয়।",
+                "metric": "Open Source",
+                "colors": {
+                    "text": "text-green-600",
+                    "bg": "bg-green-100",
+                    "fill": "fill-green-600",
+                    "stroke": "stroke-green-600",
+                    "border": "border-green-200"
+                },
+                "svgType": "cost"
+            },
+            {
+                "id": "vram",
+                "icon": "Microchip",
+                "targetModel": "SD3 Medium",
+                "category": "দক্ষতা",
+                "title": "চটপটে 4B প্যারামিটার",
+                "description": "ছোট SD মডেলগুলিতে প্রায়ই পাওয়া 'প্লাস্টিক' লুক ছাড়াই কনজিউমার হার্ডওয়্যারে ফিট করার জন্য অত্যন্ত ডিস্টিল করা।",
+                "metric": "12GB VRAM",
+                "colors": {
+                    "text": "text-blue-600",
+                    "bg": "bg-blue-100",
+                    "fill": "fill-blue-600",
+                    "stroke": "stroke-blue-600",
+                    "border": "border-blue-200"
+                },
+                "svgType": "vram"
+            },
+            {
+                "id": "versatility",
+                "icon": "Wand2",
+                "targetModel": "ঐতিহ্যবাহী মডেল",
+                "category": "ওয়ার্কফ্লো",
+                "title": "ইউনিফাইড Edit/Gen",
+                "description": "Inpainting-এর জন্য মডেল পরিবর্তন করার প্রয়োজন নেই। Klein নেটিভলি প্রসঙ্গ বোঝে।",
+                "metric": "All-in-One",
+                "colors": {
+                    "text": "text-purple-600",
+                    "bg": "bg-purple-100",
+                    "fill": "fill-purple-600",
+                    "stroke": "stroke-purple-600",
+                    "border": "border-purple-200"
+                },
+                "svgType": "language"
+            }
+        ],
+        "footer": {
+            "text1": "H100 PCIe-তে পরিমাপ করা হয়েছে",
+            "text2": "BFL অফিসিয়াল বেঞ্চমার্ক"
+        }
+    },
+    "imagePerformance": {
+        "title": "FLUX.2 Klein স্পেসিফিকেশন",
+        "description": "4B এবং 9B ভেরিয়েন্টের জন্য প্রযুক্তিগত বিবরণ",
+        "metrics": [
+            {
+                "icon": "Activity",
+                "label": "প্রয়োজনীয় ধাপ",
+                "value": "4 ধাপ",
+                "description": "অ্যাডভান্সড ডিস্টিলেশন",
+                "highlight": true
+            },
+            {
+                "icon": "Box",
+                "label": "প্যারামিটার গণনা",
+                "value": "4B / 9B",
+                "description": "Dense Transformer",
+                "highlight": false
+            },
+            {
+                "icon": "MonitorDown",
+                "label": "ন্যূনতম VRAM",
+                "value": "13 GB",
+                "description": "কনজিউমার রেডি",
+                "highlight": false
+            }
+        ],
+        "ctaText": "পারফরমেন্স টেস্ট করুন"
+    },
+    "modelTiers": {
+        "title": "Klein পরিবার",
+        "description": "গতি এবং বিশ্বস্ততার সঠিক ভারসাম্য চয়ন করুন।",
+        "label": {
+            "modelLabel": "ভেরিয়েন্ট",
+            "commingSoon": "অপেক্ষমান তালিকা"
+        },
+        "items": [
+            {
+                "name": "FLUX.2 [klein] 4B",
+                "icon": "Zap",
+                "badge": "বিদ্যুৎ গতি",
+                "description": "আলটিমেট স্পিডস্টার। 4B প্যারামিটার, সাব-সেকেন্ড ইনফারেন্স। রিয়েল-টাইম অ্যাপের জন্য নিখুঁত।",
+                "ctaText": "Run 4B Model",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-4b",
+                "isPrimary": true,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] 9B",
+                "icon": "Image",
+                "badge": "উচ্চ ফিডেলিটি",
+                "description": "কোয়ালিটি চ্যাম্পিয়ন। 9B প্যারামিটার ইন্টারঅ্যাকটিভ গতিতে প্রো লেভেল ডিটেইল অফার করে।",
+                "ctaText": "Run 9B Model",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] Base",
+                "icon": "Database",
+                "badge": "ট্রেনারদের জন্য",
+                "description": "ফাউন্ডেশন। আনডিস্টিলড ওয়েট। LoRA ট্রেনিং-এর জন্য আদর্শ।",
+                "ctaText": "Run Base Model",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            }
+        ],
+        "bottomCta": {
+            "title": "আরও সৃজনশীল AI খুঁজছেন?",
+            "description": "Pro সংস্করণ সহ FLUX.2 মডেলের সম্পূর্ণ স্যুট অ্যাক্সেস করুন।",
+            "buttonText": "Pro-তে যান",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    },
+    "cta": {
+        "title": "জিরো সেটআপ। ইনস্ট্যান্ট আর্ট।",
+        "description": "ডাউনলোডের জন্য কেন অপেক্ষা করবেন? আপনার ব্রাউজারে অবিলম্বে FLUX.2 Klein-এর শক্তির অভিজ্ঞতা নিন।",
+        "button": {
+            "text": "জেনারেট শুরু করুন (< 1s)",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    }
+}

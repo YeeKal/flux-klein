@@ -1,0 +1,49 @@
+{
+    "navigation": {
+        "home": "홈",
+        "tools": "도구",
+        "about": "소개",
+        "contact": "문의",
+        "login": "로그인",
+        "getStarted": "시작하기"
+    },
+    "seo": {
+        "title": "FLUX.2 Klein 온라인 - 초미만(Sub-Second) AI 이미지 생성기 | fluxklein.org",
+        "description": "Black Forest Labs 사상 가장 빠른 FLUX.2 Klein 모델을 경험하세요. 초미만(<0.5초)으로 고품질 이미지를 생성합니다. Apache 2.0 라이선스 (4B), 통합 편집 기능, 소비자용 GPU에 최적화되었습니다. 지금 온라인에서 무료로 사용해 보세요.",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, 빠른 AI 이미지 생성기, Apache 2.0 AI 모델, 대화형 이미지 생성, 초미만 추론, 저지연 확산 모델",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "업그레이드",
+        "account": "계정"
+    },
+    "header": {
+        "createLabel": "만들기",
+        "galleryLabel": "갤러리",
+        "FeaturesLabel": "기능",
+        "switch-language": "언어"
+    },
+    "footer": {
+        "tagline": "즉각적. 사실적. 무한함.",
+        "copyright": " All rights reserved.",
+        "sections": [
+            {
+                "title": "프로젝트",
+                "links": []
+            },
+            {
+                "title": "법적 고지",
+                "links": []
+            }
+        ],
+        "friendslinklabel": "친구",
+        "disclaimer": "면책 조항: 이 애플리케이션은 독립적인 타사 도구입니다. 당사는 Black Forest Labs와 제휴, 보증 또는 관련이 없습니다. 당사 서비스는 승인된 공용 API를 통해 Flux Klein 모델을 활용합니다."
+    },
+    "notFound": {
+        "title": "프롬프트 실패",
+        "subTitle": "404: 환각(Hallucination)",
+        "description": "AI가 최선을 다했지만 이 페이지는 잠재 공간(Latent Space)에 존재하지 않습니다. 삭제되었거나 처음부터 존재하지 않았을 수 있습니다.",
+        "button": "멋진 것 생성하기"
+    }
+}

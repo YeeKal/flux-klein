@@ -1,0 +1,501 @@
+{
+    "seo": {
+        "title": "FLUX.2 Klein 線上體驗 - 亞秒級 AI 影像生成器 | fluxklein.org",
+        "description": "體驗 Black Forest Labs 迄今最快的 FLUX.2 Klein 模型。亞秒級 (<0.5s) 生成高保真影像。Apache 2.0 授權 (4B)，具備統一編輯功能，針對消費級 GPU 最佳化。立即免費線上試玩。",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, 快速 AI 繪圖, Apache 2.0 AI 模型, 互動式影像生成, 亞秒級推論, 低延遲擴散模型",
+        "ogImage": "https://fluxklein.org/og-flux-klein.webp",
+        "creator": "@blackforestlabs_fan",
+        "structuredData": [
+            {
+                "@context": "https://schema.org",
+                "@type": "SoftwareApplication",
+                "name": "FLUX.2 Klein Online Generator",
+                "applicationCategory": "DesignApplication",
+                "operatingSystem": "Any (Web-based)",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "0",
+                    "priceCurrency": "USD"
+                },
+                "aggregateRating": {
+                    "@type": "AggregateRating",
+                    "ratingValue": "4.9",
+                    "reviewCount": "1840"
+                },
+                "featureList": [
+                    "亞秒級 AI 影像生成",
+                    "支援文生圖與圖生圖",
+                    "多參考圖生成",
+                    "在消費級 GPU 上運行",
+                    "開放權重，對開發者友善"
+                ]
+            }
+        ]
+    },
+    "hero": {
+        "eyebrow": "🚀 重磅發布：FLUX.2 Klein 系列",
+        "titlePrefix": "即時影像創作，使用",
+        "tagline": "使用 FLUX.2-klein 即刻生成並編輯高品質 AI 視覺作品 —— 專為互動式工作流程與開發者整合打造。",
+        "ctaButton": {
+            "text": "試用 FLUX.2 Klein",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        },
+        "proButtonLable": "使用更多模型生成",
+        "features": [
+            {
+                "icon": "Zap",
+                "text": "亞秒級延遲"
+            },
+            {
+                "icon": "ImageIcon",
+                "text": "照片級寫實畫質"
+            },
+            {
+                "icon": "Layers",
+                "text": "統一編輯能力"
+            }
+        ],
+        "backgroundImage": "https://fluxklein.org/hero-klein-abstract.webp"
+    },
+    "playground": {
+        "imageGenerator": {
+            "quotaLabel": "⚡ Klein 點數：剩餘 {quota}",
+            "turnstileError": "驗證失敗，請重新整理。"
+        },
+        "actionButtons": {
+            "wantUnlimited": "需要更高吞吐量？",
+            "noCaptcha": "免排隊？",
+            "reset": "清除",
+            "random": "好手氣",
+            "generating": "蒸餾中...",
+            "run": "極速生成",
+            "free": "(免費展示)",
+            "noLoginRequired": "即刻存取 • 無需設定"
+        },
+        "promptInput": {
+            "placeholder": "賽博龐克風格的街頭小吃攤，霓虹燈光，8k 電影質感...",
+            "imageCount": {
+                "one": "1 張影像",
+                "two": "2 張影像",
+                "four": "4 張影像"
+            },
+            "captcha": {
+                "on": "開啟",
+                "off": "關閉"
+            }
+        },
+        "imageCard": {
+            "generating": "渲染中...",
+            "waiting": "等待輸入...",
+            "downloadImage": "儲存 JPG",
+            "downloadHighRes": "儲存 PNG",
+            "downloadFailed": "儲存失敗"
+        },
+        "resultsGrid": {
+            "prompt": "輸入提示詞：",
+            "generatedImages": "Klein 輸出"
+        },
+        "verification": {
+            "title": "人機驗證",
+            "description": "為維持免費的亞秒級服務，請驗證您是人類。",
+            "initializing": "正在載入安全挑戰...",
+            "upgradeToSkip": "獲取 API 存取權限已略過",
+            "signInToSkip": "登入以略過",
+            "cancel": "取消"
+        },
+        "pricingModal": {
+            "title": {
+                "loggedIn": "擴展您的生產力",
+                "loggedOut": "獲取更多 Flux 算力"
+            },
+            "description": {
+                "loggedIn": "存取 FLUX.2 Klein API 進行商業整合。",
+                "loggedOut": "註冊以儲存您的生成歷史紀錄並解鎖批次處理功能。"
+            },
+            "plans": {
+                "free": {
+                    "title": "訪客",
+                    "features": [
+                        {
+                            "icon": "Check",
+                            "text": "使用 [klein] 4B",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "Check",
+                            "text": "標準速度",
+                            "highlight": true
+                        },
+                        {
+                            "icon": "X",
+                            "text": "含浮水印",
+                            "highlight": false
+                        }
+                    ]
+                },
+                "pro": {
+                    "badge": "極致效能",
+                    "title": "創作者",
+                    "features": [
+                        {
+                            "icon": "Zap",
+                            "text": "優先使用 [klein] 9B"
+                        },
+                        {
+                            "icon": "Layers",
+                            "text": "進階局部重繪工具"
+                        },
+                        {
+                            "icon": "Download",
+                            "text": "商業授權許可"
+                        }
+                    ],
+                    "cta": "立即升級"
+                }
+            },
+            "footer": {
+                "promo": "🔥 首發特惠：包含 API 點數",
+                "viewPlans": "查看定價",
+                "guarantee": "Stripe 安全支付"
+            }
+        }
+    },
+    "imageGallery": {
+        "title": "即時影像生成案例",
+        "description": "FLUX.2-klein 生成的真實影像精選藝廊，展示了其在不同風格和主題下的提示詞準確性、視覺保真度和即時效能。",
+        "images": [
+            {
+                "src": "https://cdn.fluxklein.org/gallery/stylized-portrait-fox.webp",
+                "alt": "一隻穿著小探險夾克的狐狸風格化肖像，眼神富有表現力，繪畫插圖風格，溫暖的橙色和青色調，柔和的筆觸，詳細的毛髮紋理，異想天開但高品質"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/anime-girl-1.webp",
+                "alt": "一幅動漫風格的插圖"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/klein-phrase.webp",
+                "alt": "明亮充氣的短語 'KLEIN'，裝飾著紅白相間的條紋，營造出迷人的旋轉效果"
+            },
+            {
+                "src": "https://cdn.fluxklein.org/gallery/fox-on-chair.webp",
+                "alt": "一隻狐狸坐在陽光充足房間裡的木椅上"
+            }
+        ]
+    },
+    "features": {
+        "title": "為何 FLUX.2-klein 如此出眾",
+        "description": "FLUX.2-klein 透過結合極速推論速度與靈活的生成工作流程，重新定義了互動式 AI 視覺體驗。",
+        "items": [
+            {
+                "icon": "Zap",
+                "title": "亞秒級推論",
+                "description": "由先進的對抗蒸餾技術驅動，FLUX.2 Klein 在 H100 上實現了低於 0.5 秒的推論時間。這帶來一種真正「互動式」的體驗，影像隨您的輸入即時演變。"
+            },
+            {
+                "icon": "Layers",
+                "title": "統一的文字與影像輸入",
+                "description": "支援經典的文生圖、圖生圖以及無需切換模型的多參考圖生成。"
+            },
+            {
+                "icon": "Cpu",
+                "title": "針對消費級 GPU 最佳化",
+                "description": "在經濟實惠的顯示卡上高效運行，無需企業級硬體即可廣泛存取。"
+            },
+            {
+                "icon": "Scale",
+                "title": "多參考圖控制",
+                "description": "使用多張參考影像引導輸出，以獲得更準確的風格或主體一致性。"
+            },
+            {
+                "icon": "ShieldCheck",
+                "title": "開放模型與客製化",
+                "description": "官方開放權重發布使 FLUX.2-klein 非常適合微調、自訂工作流程和研究開發。"
+            },
+            {
+                "icon": "Repeat",
+                "title": "連貫的多鏡頭編輯",
+                "description": "Klein 在結構一致性方面表現出色。其統一注意力機制允許在編輯任務中精確保留主體，非常適合一致的角色創作和迭代設計工作流程。"
+            }
+        ]
+    },
+    "useCases": {
+        "title": "FLUX.2-klein 實際應用場景",
+        "description": "工程師、創作者和設計師已將 FLUX.2-klein 應用於需要速度、靈活性和多模態視覺控制的工作流程中。",
+        "scenarios": [
+            {
+                "key": "product-marketing",
+                "shortTitle": "電商視覺圖",
+                "originalTitle": "即時產品視覺圖與行銷素材",
+                "tagline": "無需攝影拍攝即可生成精美的產品渲染圖和行銷影像。",
+                "description": "電商團隊可以快速生成不同光照、背景和場景下的產品原型圖——大幅降低線上目錄的時間和成本。",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/product-marketing.webp",
+                        "alt": "case1-product-marketing"
+                    }
+                ]
+            },
+            {
+                "key": "mobile-app-design",
+                "shortTitle": "行動應用 UI 原型",
+                "originalTitle": "逼真 UI 與圖形概念",
+                "tagline": "生成帶有真實紋理和品牌元素的 UI 設計稿。",
+                "description": "UI 設計師可以直接透過提示詞起草介面截圖、圖示和概念藝術，加速迭代週期。",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/mobile-ui.webp",
+                        "alt": "使用 FLUX.2-klein 生成的行動 UI 設計原型"
+                    }
+                ]
+            },
+            {
+                "key": "game-art-prototyping",
+                "shortTitle": "遊戲概念藝術",
+                "originalTitle": "遊戲開發的快速概念迭代",
+                "tagline": "在預製作階段快速生成遊戲資產和概念草圖。",
+                "description": "遊戲工作室可以為早期視覺定調和團隊對齊製作多個角色、環境或道具變體。",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/game-concept.webp",
+                        "alt": "FLUX.2-klein 製作的遊戲概念藝術"
+                    }
+                ]
+            },
+            {
+                "key": "educational-content",
+                "shortTitle": "視覺學習材料",
+                "originalTitle": "AI 生成的教育插圖",
+                "tagline": "更快地建立視覺解釋以支援學習模組。",
+                "description": "教師和教學設計師可以在幾秒鐘內生成圖表、插圖範例和視覺敘事元素。",
+                "images": [
+                    {
+                        "src": "https://cdn.fluxklein.org/home/education.webp",
+                        "alt": "使用 FLUX.2-klein 建立的教育視覺材料"
+                    }
+                ]
+            }
+        ]
+    },
+    "faq": {
+        "title": "關於 FLUX.2 Klein 的常見問題",
+        "items": [
+            {
+                "question": "什麼是 FLUX.2-klein？",
+                "answer": "FLUX.2-klein 是 Black Forest Labs 發布的一款輕量級、超快速的 AI 影像生成與編輯模型，支援文生圖、圖生圖和多參考圖生成。"
+            },
+            {
+                "question": "FLUX.2-klein 生成圖片有多快？",
+                "answer": "得益於最佳化的架構和量化技術，FLUX.2-klein 可以在相容的消費級 GPU 上實現亞秒級生成。"
+            },
+            {
+                "question": "FLUX.2-klein 支援影像編輯工作流程嗎？",
+                "answer": "支援 —— 該統一模型支援風格遷移、影像變體以及由參考視覺引導生成等編輯工作流程。"
+            },
+            {
+                "question": "我可以在消費級硬體上使用 FLUX.2-klein 嗎？",
+                "answer": "可以。FLUX.2-klein 專為在 12–16GB VRAM 的中階 GPU 上高效運行而設計，無需企業級硬體。"
+            },
+            {
+                "question": "FLUX.2-klein 是開源的嗎？",
+                "answer": "FLUX.2-klein 的特定版本已根據開放授權發布，支援微調、研究和自訂整合。"
+            },
+            {
+                "question": "它與更大的模型相比如何？",
+                "answer": "雖然更大的模型可能提供些微的品質提升，但 FLUX.2-klein 優先考慮速度和靈活性，使其成為互動式和即時使用情境的理想選擇。"
+            },
+            {
+                "question": "我可以將 FLUX.2-klein 整合到我的應用中嗎？",
+                "answer": "可以。FLUX.2-klein 的開放權重和開發者導向使其非常適合整合到創意工具和平台中。"
+            },
+            {
+                "question": "FLUX.2-klein 支援哪些輸入？",
+                "answer": "該模型支援文字提示詞和影像參考，允許透過混合工作流程實現可控的視覺輸出。"
+            },
+            {
+                "question": "FLUX.2 Klein 4B 和 9B 有什麼區別？",
+                "answer": "主要區別在於尺寸和細節的平衡。4B 模型最快、最輕量，針對消費級硬體最佳化，並在寬鬆的 Apache 2.0 授權下發布。9B 模型提供更高的保真度和提示詞依從性，適合專業使用情境，但需要稍多的顯存。"
+            },
+            {
+                "question": "我可以將 FLUX.2 Klein 用於商業專案嗎？",
+                "answer": "可以！FLUX.2 [klein] 4B 模型在 Apache 2.0 授權下發布，明確允許商業使用、修改和分發。9B 模型屬於 FLUX.1 [dev] 非商業授權。"
+            },
+            {
+                "question": "'亞秒級' 到底有多快？",
+                "answer": "在企業級硬體（如 H100）上，FLUX.2 Klein 可以在 0.5 秒內生成影像。在從高階消費級 GPU（如 RTX 4090）上，您可以獲得近乎即時的結果，感覺就像即時繪畫工具一樣。"
+            },
+            {
+                "question": "我在哪裡可以無需安裝直接試用 FLUX.2 Klein？",
+                "answer": "您可以直接在這裡試用！我們已經透過 z-image.app 整合了該模型。只需向上捲動到頂部區域，輸入提示詞，點擊生成，即可親身體驗極速。"
+            },
+            {
+                "question": "它支援圖生圖或局部重繪嗎？",
+                "answer": "支援。Klein 的突破性功能之一是其統一架構。與以前需要單獨檢查點進行重繪的模型不同，Klein 在同一模型權重內處理文生圖和影像編輯/重繪。"
+            },
+            {
+                "question": "該模型相容 ComfyUI 嗎？",
+                "answer": "是的，社群已經更新了 ComfyUI 以支援 FLUX.2 架構。您可以直接載入 GGUF 或 SafeTensors 檢查點並開始建立工作流程。"
+            }
+        ]
+    },
+    "modelComparison": {
+        "title": "定義速度新前沿",
+        "badge": "效能基準",
+        "description": "FLUX.2 Klein 重新定義了延遲與品質之間的權衡。將其與上一代快速模型進行比較。",
+        "items": [
+            {
+                "id": "latency",
+                "icon": "Timer",
+                "targetModel": "FLUX.1 Schnell",
+                "category": "推論時間",
+                "title": "2倍推論速度",
+                "description": "Klein 以低於 0.5 秒的速度顯著超越了之前的速度之王 Schnell，實現了真正的互動式幀率。",
+                "metric": "< 0.5s",
+                "colors": {
+                    "text": "text-orange-600",
+                    "bg": "bg-orange-100",
+                    "fill": "fill-orange-600",
+                    "stroke": "stroke-orange-600",
+                    "border": "border-orange-200"
+                },
+                "svgType": "speed"
+            },
+            {
+                "id": "licensing",
+                "icon": "Scale",
+                "targetModel": "Midjourney / DALL-E 3",
+                "category": "自由度",
+                "title": "開放 Apache 2.0",
+                "description": "透過 Klein 4B，您可以完全擁有用於商業部署的權重，而不是封閉的 API。",
+                "metric": "開源",
+                "colors": {
+                    "text": "text-green-600",
+                    "bg": "bg-green-100",
+                    "fill": "fill-green-600",
+                    "stroke": "stroke-green-600",
+                    "border": "border-green-200"
+                },
+                "svgType": "cost"
+            },
+            {
+                "id": "vram",
+                "icon": "Microchip",
+                "targetModel": "SD3 Medium",
+                "category": "效率",
+                "title": "精簡 4B 參數",
+                "description": "高度蒸餾以適應消費級硬體，且沒有小型 SD 模型中常見的「塑膠感」。",
+                "metric": "12GB 顯存",
+                "colors": {
+                    "text": "text-blue-600",
+                    "bg": "bg-blue-100",
+                    "fill": "fill-blue-600",
+                    "stroke": "stroke-blue-600",
+                    "border": "border-blue-200"
+                },
+                "svgType": "vram"
+            },
+            {
+                "id": "versatility",
+                "icon": "Wand2",
+                "targetModel": "傳統模型",
+                "category": "工作流程",
+                "title": "統一 編輯/生成",
+                "description": "無需切換模型即可進行局部重繪。Klein 原生理解創造和修改的上下文。",
+                "metric": "多合一",
+                "colors": {
+                    "text": "text-purple-600",
+                    "bg": "bg-purple-100",
+                    "fill": "fill-purple-600",
+                    "stroke": "stroke-purple-600",
+                    "border": "border-purple-200"
+                },
+                "svgType": "language"
+            }
+        ],
+        "footer": {
+            "text1": "基於 H100 PCIe 測得",
+            "text2": "BFL 官方基準測試"
+        }
+    },
+    "imagePerformance": {
+        "title": "FLUX.2 Klein 規格",
+        "description": "4B 和 9B 變體的技術規格",
+        "metrics": [
+            {
+                "icon": "Activity",
+                "label": "所需步數",
+                "value": "4 步",
+                "description": "對抗蒸馏",
+                "highlight": true
+            },
+            {
+                "icon": "Box",
+                "label": "參數數量",
+                "value": "4B / 9B",
+                "description": "密集 Transformer",
+                "highlight": false
+            },
+            {
+                "icon": "MonitorDown",
+                "label": "最低顯存",
+                "value": "13 GB",
+                "description": "消費級就緒",
+                "highlight": false
+            }
+        ],
+        "ctaText": "立即測試效能"
+    },
+    "modelTiers": {
+        "title": "Klein 家族",
+        "description": "為您的應用選擇速度與保真度的最佳平衡。",
+        "label": {
+            "modelLabel": "變體",
+            "commingSoon": "候補名單"
+        },
+        "items": [
+            {
+                "name": "FLUX.2 [klein] 4B",
+                "icon": "Zap",
+                "badge": "閃電般快速",
+                "description": "終極極速者。4B 參數，亞秒級推論。非常適合邊緣設備、即時應用和商業規模化。",
+                "ctaText": "運行 4B 模型",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-4b",
+                "isPrimary": true,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] 9B",
+                "icon": "Image",
+                "badge": "高保真",
+                "description": "畫質冠軍。9B 參數提供近乎 Pro 級別的細節，同時保持互動式速度（約 1 秒）。",
+                "ctaText": "運行 9B 模型",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            },
+            {
+                "name": "FLUX.2 [klein] Base",
+                "icon": "Database",
+                "badge": "訓練專用",
+                "description": "基石模型。包含架構完整潛在能力的未蒸餾權重。非常適合訓練 LoRA 和微調。",
+                "ctaText": "運行 Base 模型",
+                "link": "https://z-image.app/create?modelId=flux-2-klein-9b",
+                "isPrimary": false,
+                "comingSoon": false
+            }
+        ],
+        "bottomCta": {
+            "title": "尋找更多創意 AI？",
+            "description": "存取全套 FLUX.2 模型，包括具有增強功能和商業授權的 Pro 版本。",
+            "buttonText": "前往 Pro",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    },
+    "cta": {
+        "title": "零設定。即刻創作。",
+        "description": "何必等待下載和處理 Python 環境錯誤？在您的瀏覽器中立即體驗 FLUX.2 Klein 的強大功能。由 z-image.app 基礎設施支援。",
+        "button": {
+            "text": "開始生成 (< 1s)",
+            "link": "https://z-image.app/create?modelId=flux-2-klein-4b"
+        }
+    }
+}

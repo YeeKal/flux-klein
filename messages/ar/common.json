@@ -1,0 +1,49 @@
+{
+    "navigation": {
+        "home": "الرئيسية",
+        "tools": "الأدوات",
+        "about": "حول",
+        "contact": "اتصل بنا",
+        "login": "تسجيل الدخول",
+        "getStarted": "ابدأ الآن"
+    },
+    "seo": {
+        "title": "FLUX.2 Klein Online - مولد صور بالذكاء الاصطناعي فائق السرعة | fluxklein.org",
+        "description": "جرب FLUX.2 Klein، أسرع نموذج من Black Forest Labs. قم بتوليد صور عالية الدقة في <0.5 ثانية. ترخيص Apache 2.0 (4B)، إمكانيات تحرير موحدة، ومُحسّن لوحدات معالجة الرسومات الاستهلاكية. جربه مجانًا عبر الإنترنت.",
+        "keywords": "FLUX.2 klein, FLUX.2 klein 4B, FLUX.2 klein 9B, Black Forest Labs, مولد صور ذكاء اصطناعي سريع, نموذج ذكاء اصطناعي Apache 2.0, توليد صور تفاعلي, استدلال في أقل من ثانية, انتشار منخفض الكمون",
+        "ogImage": "https://cdn.z-image.app/visual-logo/ogimage.webp",
+        "creator": "@yeekal"
+    },
+    "account": {
+        "upgrade": "ترقية",
+        "account": "الحساب"
+    },
+    "header": {
+        "createLabel": "إنشاء",
+        "galleryLabel": "المعرض",
+        "FeaturesLabel": "الميزات",
+        "switch-language": "اللغة"
+    },
+    "footer": {
+        "tagline": "فوري. واقعي. بلا حدود.",
+        "copyright": " جميع الحقوق محفوظة.",
+        "sections": [
+            {
+                "title": "المشروع",
+                "links": []
+            },
+            {
+                "title": "قانوني",
+                "links": []
+            }
+        ],
+        "friendslinklabel": "أصدقاء",
+        "disclaimer": "إخلاء مسؤولية: هذا التطبيق هو أداة طرف ثالث مستقلة. نحن لسنا تابعين أو معتمدين أو مرتبطين بـ Black Forest Labs. خدمتنا تستخدم نماذج Flux Klein من خلال واجهات برمجة التطبيقات العامة المصرح بها."
+    },
+    "notFound": {
+        "title": "فشلت المطالبة",
+        "subTitle": "404: هلوسة",
+        "description": "بذل الذكاء الاصطناعي لدينا قصارى جهده، لكن هذه الصفحة غير موجودة في الفضاء الكامن. ربما تم حذفها أو لم تكن موجودة أبدًا.",
+        "button": "أنشئ شيئًا رائعًا"
+    }
+}
